@@ -150,3 +150,16 @@ Three seeds completed all four cases:
 The first fully cold 126,650-token request took 92.48 s. The remaining requests stabilized near 43-49 s. Exact, distractor, multi-hop, and not-present answers and citations remained correct.
 
 A matched Mac 128K run has not started. The Mac cannot be rebooted non-interactively because `sudo` requires a password, and live background load was high (load average 8.04 with VS Code/Pylance above 170% CPU plus WindowServer and CapCut). Running a multi-hour 128K comparison under that state would not be a defensible controlled measurement. This is an environment blocker, not an unsupported/OOM classification.
+
+## 256K GX10 retrieval screen
+
+After increasing the vLLM context limit to 262,144, the deterministic Stage 3 requests contained 239,696 to 252,266 actual input tokens. The runtime remained patched vLLM with the official NVIDIA NVFP4 checkpoint, Marlin weight-only fallback, native Qwen MTP, eager execution, one sequence, and disabled prefix caching.
+
+Three seeds completed all four cases:
+
+- Retrieval accuracy: 12/12.
+- Median TTFT: 127.45 s (123.01-175.10 s).
+- Median decode: 25.62 tok/s (22.45-27.95 tok/s).
+- Median E2E: 128.61 s (124.23-176.13 s).
+
+The first fully cold request again carried extra initialization cost. Exact, distractor, multi-hop, and not-present outputs and citations remained correct near the model's advertised 256K context boundary.
