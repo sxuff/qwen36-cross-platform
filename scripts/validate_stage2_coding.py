@@ -7,11 +7,48 @@ import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+HIDDEN_TESTS = '''
+
+def test_hidden_capacity_validation():
+    import pytest
+    with pytest.raises(ValueError):
+        LRUCache(0)
+    with pytest.raises(ValueError):
+        LRUCache(-1)
+
+def test_hidden_lru_eviction_and_access_refresh():
+    cache = LRUCache(2)
+    cache.put("a", 1)
+    cache.put("b", 2)
+    assert cache.get("a") == 1
+    cache.put("c", 3)
+    assert "a" in cache
+    assert "b" not in cache
+    assert cache.get("b") is None
+    assert cache.get("c") == 3
+
+def test_hidden_update_delete_contains_and_len():
+    cache = LRUCache(2)
+    cache.put("a", 1)
+    cache.put("a", 9)
+    assert cache.get("a") == 9
+    assert len(cache) == 1
+    assert cache.delete("a") is True
+    assert cache.delete("a") is False
+    assert "a" not in cache
+    assert len(cache) == 0
+'''
 
 
 def extract_python(text: str) -> str:
     match = re.search(r"```python\s*(.*?)(?:```|\Z)", text, re.DOTALL)
     return match.group(1) if match else text
+
+
+def implementation_only(code: str) -> str:
+    markers = ["\nimport pytest", "\nclass Test", "\ndef test_"]
+    positions = [code.find(marker) for marker in markers if code.find(marker) >= 0]
+    return code[: min(positions)] if positions else code
 
 
 def main() -> None:
@@ -22,7 +59,10 @@ def main() -> None:
             continue
         result_path = config_path.with_name("results.jsonl")
         result = json.loads(result_path.read_text().splitlines()[0])
-        code = extract_python(result.get("output_text", ""))
+        output_text = result.get("output_text", "")
+        raw_code = extract_python(output_text)
+        included_tests = bool(re.search(r"(^|\n)(def test_|class Test|import pytest)", output_text))
+        code = implementation_only(raw_code) + HIDDEN_TESTS
         with tempfile.TemporaryDirectory(prefix="qwen36-stage2-") as directory:
             test_file = Path(directory) / "test_generated.py"
             test_file.write_text(code)
@@ -40,6 +80,8 @@ def main() -> None:
             "generated_tokens": result.get("generated_tokens"),
             "pytest_exit_code": proc.returncode,
             "quality_score": 1.0 if proc.returncode == 0 else 0.0,
+            "included_requested_tests": included_tests,
+            "response_complete": result.get("finish_reason") != "length",
             "stdout": proc.stdout[-4000:],
             "stderr": proc.stderr[-4000:],
         }

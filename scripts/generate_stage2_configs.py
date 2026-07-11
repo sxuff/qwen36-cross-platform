@@ -22,9 +22,9 @@ def main() -> None:
         base = json.loads(path.read_text())
         for seed in (11, 22, 33):
             config = json.loads(json.dumps(base))
-            config["name"] = f"stage2-{platform}-q4km-mtp-4k-seed{seed}"
+            config["name"] = f"stage2-{platform}-q4km-mtp-4k-seed{seed}-cap1024"
             config["generation"].update(
-                {"seed": seed, "max_tokens": 512, "temperature": 0, "top_p": 1}
+                {"seed": seed, "max_tokens": 1024, "temperature": 0, "top_p": 1}
             )
             config["workload"].update(
                 {
@@ -43,7 +43,7 @@ def main() -> None:
                     "quality_task": "coding-lru-smoke",
                 }
             )
-            output = output_dir / f"{platform}-q4km-mtp-4k-seed{seed}.json"
+            output = output_dir / f"{platform}-q4km-mtp-4k-seed{seed}-cap1024.json"
             output.write_text(json.dumps(config, indent=2) + "\n")
             print(output)
 
