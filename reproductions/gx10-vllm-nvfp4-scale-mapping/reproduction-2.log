@@ -1,0 +1,513 @@
+(APIServer pid=1) INFO 07-11 09:56:34 [utils.py:299] 
+(APIServer pid=1) INFO 07-11 09:56:34 [utils.py:299]        █     █     █▄   ▄█
+(APIServer pid=1) INFO 07-11 09:56:34 [utils.py:299]  ▄▄ ▄█ █     █     █ ▀▄▀ █  version 0.19.2rc1.dev134+gfe9c3d6c5
+(APIServer pid=1) INFO 07-11 09:56:34 [utils.py:299]   █▄█▀ █     █     █     █  model   nvidia/Qwen3.6-35B-A3B-NVFP4
+(APIServer pid=1) INFO 07-11 09:56:34 [utils.py:299]    ▀▀  ▀▀▀▀▀ ▀▀▀▀▀ ▀     ▀
+(APIServer pid=1) INFO 07-11 09:56:34 [utils.py:299] 
+(APIServer pid=1) INFO 07-11 09:56:34 [utils.py:233] non-default args: {'model_tag': 'nvidia/Qwen3.6-35B-A3B-NVFP4', 'model': 'nvidia/Qwen3.6-35B-A3B-NVFP4', 'trust_remote_code': True, 'revision': '491c2f1ea524c639598bf8fa787a93fed5a6fbce', 'max_model_len': 4096, 'enforce_eager': True, 'served_model_name': ['qwen36-35b-a3b-nvfp4'], 'gpu_memory_utilization': 0.85, 'max_num_seqs': 1}
+(APIServer pid=1) Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+(APIServer pid=1) INFO 07-11 09:56:41 [nixl_utils.py:20] Setting UCX_RCACHE_MAX_UNRELEASED to '1024' to avoid a rare memory leak in UCX when using NIXL.
+(APIServer pid=1) INFO 07-11 09:56:41 [nixl_utils.py:32] NIXL is available
+(APIServer pid=1) INFO 07-11 09:56:42 [model.py:554] Resolved architecture: Qwen3_5MoeForConditionalGeneration
+(APIServer pid=1) INFO 07-11 09:56:42 [model.py:1685] Using max model len 4096
+(APIServer pid=1) WARNING 07-11 09:56:42 [modelopt.py:377] Detected ModelOpt fp8 checkpoint (quant_algo=FP8). Please note that the format is experimental and could change.
+(APIServer pid=1) WARNING 07-11 09:56:42 [modelopt.py:1013] Detected ModelOpt NVFP4 checkpoint. Please note that the format is experimental and could change in future.
+(APIServer pid=1) INFO 07-11 09:56:42 [vllm.py:840] Asynchronous scheduling is enabled.
+(APIServer pid=1) WARNING 07-11 09:56:42 [vllm.py:896] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none
+(APIServer pid=1) WARNING 07-11 09:56:42 [vllm.py:907] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.
+(APIServer pid=1) INFO 07-11 09:56:42 [kernel.py:203] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['vllm_c', 'native'])
+(APIServer pid=1) INFO 07-11 09:56:42 [vllm.py:1085] Cudagraph is disabled under eager mode
+(APIServer pid=1) INFO 07-11 09:56:42 [compilation.py:303] Enabled custom fusions: norm_quant, act_quant
+(APIServer pid=1) [transformers] `Qwen2VLImageProcessorFast` is deprecated. The `Fast` suffix for image processors has been removed; use `Qwen2VLImageProcessor` instead.
+(APIServer pid=1) [transformers] The `use_fast` parameter is deprecated and will be removed in a future version. Use `backend="torchvision"` instead of `use_fast=True`, or `backend="pil"` instead of `use_fast=False`.
+INFO 07-11 09:57:07 [nixl_utils.py:32] NIXL is available
+(EngineCore pid=177) INFO 07-11 09:57:08 [core.py:107] Initializing a V1 LLM engine (v0.19.2rc1.dev134+gfe9c3d6c5) with config: model='nvidia/Qwen3.6-35B-A3B-NVFP4', speculative_config=None, tokenizer='nvidia/Qwen3.6-35B-A3B-NVFP4', skip_tokenizer_init=False, tokenizer_mode=auto, revision=491c2f1ea524c639598bf8fa787a93fed5a6fbce, tokenizer_revision=491c2f1ea524c639598bf8fa787a93fed5a6fbce, trust_remote_code=True, dtype=torch.bfloat16, max_seq_len=4096, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, decode_context_parallel_size=1, dcp_comm_backend=ag_rs, disable_custom_all_reduce=False, quantization=modelopt_mixed, quantization_config=None, enforce_eager=True, enable_return_routed_experts=False, kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None, kv_cache_metrics=False, kv_cache_metrics_sample=0.01, cudagraph_metrics=False, enable_layerwise_nvtx_tracing=False, enable_mfu_metrics=False, enable_mm_processor_stats=False, enable_logging_iteration_details=False), seed=0, served_model_name=qwen36-35b-a3b-nvfp4, enable_prefix_caching=False, enable_chunked_prefill=True, pooler_config=None, compilation_config={'mode': <CompilationMode.NONE: 0>, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['all'], 'ir_enable_torch_wrap': False, 'splitting_ops': [], 'compile_mm_encoder': False, 'cudagraph_mm_encoder': False, 'encoder_cudagraph_token_budgets': [], 'encoder_cudagraph_max_vision_items_per_batch': 0, 'encoder_cudagraph_max_frames_per_batch': None, 'compile_sizes': [], 'compile_ranges_endpoints': [2048], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'size_asserts': False, 'alignment_asserts': False, 'scalar_asserts': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': <CUDAGraphMode.NONE: 0>, 'cudagraph_num_of_warmups': 0, 'cudagraph_capture_sizes': [], 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {'fuse_norm_quant': True, 'fuse_act_quant': True, 'fuse_attn_quant': False, 'enable_sp': False, 'fuse_gemm_comms': False, 'fuse_allreduce_rms': False}, 'max_cudagraph_capture_size': 0, 'dynamic_shapes_config': {'type': <DynamicShapesType.BACKED: 'backed'>, 'evaluate_guards': False, 'assume_32_bit_indexing': False}, 'local_cache_dir': None, 'fast_moe_cold_start': False, 'static_all_moe_layers': []}, kernel_config=KernelConfig(ir_op_priority=IrOpPriorityConfig(rms_norm=['vllm_c', 'native']), enable_flashinfer_autotune=True, moe_backend='auto')
+(EngineCore pid=177) [transformers] `Qwen2VLImageProcessorFast` is deprecated. The `Fast` suffix for image processors has been removed; use `Qwen2VLImageProcessor` instead.
+(EngineCore pid=177) INFO 07-11 09:57:09 [parallel_state.py:1402] world_size=1 rank=0 local_rank=0 distributed_init_method=tcp://172.17.0.2:59195 backend=nccl
+(EngineCore pid=177) INFO 07-11 09:57:09 [parallel_state.py:1715] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 0, EP rank 0, EPLB rank N/A
+(EngineCore pid=177) Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+(EngineCore pid=177) [transformers] The `use_fast` parameter is deprecated and will be removed in a future version. Use `backend="torchvision"` instead of `use_fast=True`, or `backend="pil"` instead of `use_fast=False`.
+(EngineCore pid=177) INFO 07-11 09:57:18 [gpu_model_runner.py:4752] Starting to load model nvidia/Qwen3.6-35B-A3B-NVFP4...
+(EngineCore pid=177) INFO 07-11 09:57:18 [cuda.py:423] Using backend AttentionBackendEnum.FLASH_ATTN for vit attention
+(EngineCore pid=177) INFO 07-11 09:57:18 [mm_encoder_attention.py:230] Using AttentionBackendEnum.FLASH_ATTN for MMEncoderAttention.
+(EngineCore pid=177) INFO 07-11 09:57:18 [__init__.py:420] Selected FlashInferFP8ScaledMMLinearKernel for ModelOptFp8LinearMethod
+(EngineCore pid=177) INFO 07-11 09:57:18 [gdn_linear_attn.py:153] Using Triton/FLA GDN prefill kernel
+(EngineCore pid=177) INFO 07-11 09:57:19 [unquantized.py:299] Using FlashInfer CUTLASS Unquantized MoE backend out of potential backends: ['FlashInfer TRTLLM', 'FlashInfer CUTLASS', 'TRITON', 'BATCHED_TRITON'].
+(EngineCore pid=177) INFO 07-11 09:57:19 [cuda.py:368] Using FLASH_ATTN attention backend out of potential backends: ['FLASH_ATTN', 'FLASHINFER', 'TRITON_ATTN', 'FLEX_ATTENTION'].
+(EngineCore pid=177) INFO 07-11 09:57:19 [flash_attn.py:642] Using FlashAttention version 2
+(EngineCore pid=177) INFO 07-11 10:33:42 [weight_utils.py:615] Time spent downloading weights for nvidia/Qwen3.6-35B-A3B-NVFP4: 2181.189103 seconds
+(EngineCore pid=177) INFO 07-11 10:33:44 [weight_utils.py:904] Filesystem type for checkpoints: EXT4. Checkpoint size: 21.82 GiB. Available RAM: 46.32 GiB.
+(EngineCore pid=177) INFO 07-11 10:33:44 [weight_utils.py:927] Auto-prefetch is disabled because the filesystem (EXT4) is not a recognized network FS (NFS/Lustre). If you want to force prefetching, start vLLM with --safetensors-load-strategy=prefetch.
+(EngineCore pid=177) Loading safetensors checkpoint shards:   0% Completed | 0/3 [00:00<?, ?it/s]
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129] EngineCore failed to start.
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129] Traceback (most recent call last):
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/core.py", line 1103, in run_engine_core
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]     engine_core = EngineCoreProc(*args, engine_index=dp_rank, **kwargs)
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]   File "/usr/local/lib/python3.12/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]     return func(*args, **kwargs)
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/core.py", line 869, in __init__
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]     super().__init__(
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/core.py", line 116, in __init__
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]     self.model_executor = executor_class(vllm_config)
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]   File "/usr/local/lib/python3.12/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]     return func(*args, **kwargs)
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/executor/abstract.py", line 109, in __init__
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]     self._init_executor()
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/executor/uniproc_executor.py", line 52, in _init_executor
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]     self.driver_worker.load_model()
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/worker/gpu_worker.py", line 323, in load_model
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]     self.model_runner.load_model(load_dummy_weights=load_dummy_weights)
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]   File "/usr/local/lib/python3.12/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]     return func(*args, **kwargs)
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/worker/gpu_model_runner.py", line 4768, in load_model
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]     self.model = model_loader.load_model(
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]                  ^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]   File "/usr/local/lib/python3.12/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]     return func(*args, **kwargs)
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/model_loader/base_loader.py", line 64, in load_model
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]     self.load_weights(model, model_config)
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]   File "/usr/local/lib/python3.12/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]     return func(*args, **kwargs)
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/model_loader/default_loader.py", line 381, in load_weights
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]     loaded_weights = model.load_weights(self.get_all_weights(model_config, model))
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/models/qwen3_5.py", line 709, in load_weights
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]     return loader.load_weights(weights, mapper=self.hf_to_vllm_mapper)
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/model_loader/reload/torchao_decorator.py", line 50, in patched_model_load_weights
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]     return original_load_weights(self, weights, *args, **kwargs)
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/models/utils.py", line 355, in load_weights
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]     autoloaded_weights = set(self._load_module("", self.module, weights))
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/models/utils.py", line 302, in _load_module
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]     yield from self._load_module(
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/models/utils.py", line 275, in _load_module
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]     loaded_params = module_load_weights(weights)
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/models/qwen3_5.py", line 549, in load_weights
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]     return loader.load_weights(weights)
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/model_loader/reload/torchao_decorator.py", line 50, in patched_model_load_weights
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]     return original_load_weights(self, weights, *args, **kwargs)
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/models/utils.py", line 355, in load_weights
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]     autoloaded_weights = set(self._load_module("", self.module, weights))
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/models/utils.py", line 302, in _load_module
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]     yield from self._load_module(
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/models/utils.py", line 275, in _load_module
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]     loaded_params = module_load_weights(weights)
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/models/qwen3_5.py", line 410, in load_weights
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]     param = params_dict[name_mapped]
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129]             ~~~~~~~~~~~^^^^^^^^^^^^^
+(EngineCore pid=177) ERROR 07-11 10:33:52 [core.py:1129] KeyError: 'layers.0.mlp.experts.w2_input_scale'
+(EngineCore pid=177) Process EngineCore:
+(EngineCore pid=177) Traceback (most recent call last):
+(EngineCore pid=177)   File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+(EngineCore pid=177)     self.run()
+(EngineCore pid=177)   File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+(EngineCore pid=177)     self._target(*self._args, **self._kwargs)
+(EngineCore pid=177)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/core.py", line 1133, in run_engine_core
+(EngineCore pid=177)     raise e
+(EngineCore pid=177)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/core.py", line 1103, in run_engine_core
+(EngineCore pid=177)     engine_core = EngineCoreProc(*args, engine_index=dp_rank, **kwargs)
+(EngineCore pid=177)                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=177)   File "/usr/local/lib/python3.12/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(EngineCore pid=177)     return func(*args, **kwargs)
+(EngineCore pid=177)            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=177)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/core.py", line 869, in __init__
+(EngineCore pid=177)     super().__init__(
+(EngineCore pid=177)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/core.py", line 116, in __init__
+(EngineCore pid=177)     self.model_executor = executor_class(vllm_config)
+(EngineCore pid=177)                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=177)   File "/usr/local/lib/python3.12/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(EngineCore pid=177)     return func(*args, **kwargs)
+(EngineCore pid=177)            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=177)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/executor/abstract.py", line 109, in __init__
+(EngineCore pid=177)     self._init_executor()
+(EngineCore pid=177)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/executor/uniproc_executor.py", line 52, in _init_executor
+(EngineCore pid=177)     self.driver_worker.load_model()
+(EngineCore pid=177)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/worker/gpu_worker.py", line 323, in load_model
+(EngineCore pid=177)     self.model_runner.load_model(load_dummy_weights=load_dummy_weights)
+(EngineCore pid=177)   File "/usr/local/lib/python3.12/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(EngineCore pid=177)     return func(*args, **kwargs)
+(EngineCore pid=177)            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=177)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/worker/gpu_model_runner.py", line 4768, in load_model
+(EngineCore pid=177)     self.model = model_loader.load_model(
+(EngineCore pid=177)                  ^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=177)   File "/usr/local/lib/python3.12/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(EngineCore pid=177)     return func(*args, **kwargs)
+(EngineCore pid=177)            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=177)   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/model_loader/base_loader.py", line 64, in load_model
+(EngineCore pid=177)     self.load_weights(model, model_config)
+(EngineCore pid=177)   File "/usr/local/lib/python3.12/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(EngineCore pid=177)     return func(*args, **kwargs)
+(EngineCore pid=177)            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=177)   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/model_loader/default_loader.py", line 381, in load_weights
+(EngineCore pid=177)     loaded_weights = model.load_weights(self.get_all_weights(model_config, model))
+(EngineCore pid=177)                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=177)   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/models/qwen3_5.py", line 709, in load_weights
+(EngineCore pid=177)     return loader.load_weights(weights, mapper=self.hf_to_vllm_mapper)
+(EngineCore pid=177)            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=177)   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/model_loader/reload/torchao_decorator.py", line 50, in patched_model_load_weights
+(EngineCore pid=177)     return original_load_weights(self, weights, *args, **kwargs)
+(EngineCore pid=177)            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=177)   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/models/utils.py", line 355, in load_weights
+(EngineCore pid=177)     autoloaded_weights = set(self._load_module("", self.module, weights))
+(EngineCore pid=177)                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=177)   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/models/utils.py", line 302, in _load_module
+(EngineCore pid=177)     yield from self._load_module(
+(EngineCore pid=177)   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/models/utils.py", line 275, in _load_module
+(EngineCore pid=177)     loaded_params = module_load_weights(weights)
+(EngineCore pid=177)                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=177)   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/models/qwen3_5.py", line 549, in load_weights
+(EngineCore pid=177)     return loader.load_weights(weights)
+(EngineCore pid=177)            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=177)   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/model_loader/reload/torchao_decorator.py", line 50, in patched_model_load_weights
+(EngineCore pid=177)     return original_load_weights(self, weights, *args, **kwargs)
+(EngineCore pid=177)            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=177)   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/models/utils.py", line 355, in load_weights
+(EngineCore pid=177)     autoloaded_weights = set(self._load_module("", self.module, weights))
+(EngineCore pid=177)                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=177)   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/models/utils.py", line 302, in _load_module
+(EngineCore pid=177)     yield from self._load_module(
+(EngineCore pid=177)   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/models/utils.py", line 275, in _load_module
+(EngineCore pid=177)     loaded_params = module_load_weights(weights)
+(EngineCore pid=177)                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=177)   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/models/qwen3_5.py", line 410, in load_weights
+(EngineCore pid=177)     param = params_dict[name_mapped]
+(EngineCore pid=177)             ~~~~~~~~~~~^^^^^^^^^^^^^
+(EngineCore pid=177) KeyError: 'layers.0.mlp.experts.w2_input_scale'
+(EngineCore pid=177) Loading safetensors checkpoint shards:   0% Completed | 0/3 [00:07<?, ?it/s]
+(EngineCore pid=177) 
+[rank0]:[W711 10:33:52.314516217 ProcessGroupNCCL.cpp:1575] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
+(APIServer pid=1) Traceback (most recent call last):
+(APIServer pid=1)   File "/usr/local/bin/vllm", line 10, in <module>
+(APIServer pid=1)     sys.exit(main())
+(APIServer pid=1)              ^^^^^^
+(APIServer pid=1)   File "/usr/local/lib/python3.12/dist-packages/vllm/entrypoints/cli/main.py", line 75, in main
+(APIServer pid=1)     args.dispatch_function(args)
+(APIServer pid=1)   File "/usr/local/lib/python3.12/dist-packages/vllm/entrypoints/cli/serve.py", line 122, in cmd
+(APIServer pid=1)     uvloop.run(run_server(args))
+(APIServer pid=1)   File "/usr/local/lib/python3.12/dist-packages/uvloop/__init__.py", line 96, in run
+(APIServer pid=1)     return __asyncio.run(
+(APIServer pid=1)            ^^^^^^^^^^^^^^
+(APIServer pid=1)   File "/usr/lib/python3.12/asyncio/runners.py", line 195, in run
+(APIServer pid=1)     return runner.run(main)
+(APIServer pid=1)            ^^^^^^^^^^^^^^^^
+(APIServer pid=1)   File "/usr/lib/python3.12/asyncio/runners.py", line 118, in run
+(APIServer pid=1)     return self._loop.run_until_complete(task)
+(APIServer pid=1)            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=1)   File "uvloop/loop.pyx", line 1518, in uvloop.loop.Loop.run_until_complete
+(APIServer pid=1)   File "/usr/local/lib/python3.12/dist-packages/uvloop/__init__.py", line 48, in wrapper
+(APIServer pid=1)     return await main
+(APIServer pid=1)            ^^^^^^^^^^
+(APIServer pid=1)   File "/usr/local/lib/python3.12/dist-packages/vllm/entrypoints/openai/api_server.py", line 678, in run_server
+(APIServer pid=1)     await run_server_worker(listen_address, sock, args, **uvicorn_kwargs)
+(APIServer pid=1)   File "/usr/local/lib/python3.12/dist-packages/vllm/entrypoints/openai/api_server.py", line 692, in run_server_worker
+(APIServer pid=1)     async with build_async_engine_client(
+(APIServer pid=1)                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=1)   File "/usr/lib/python3.12/contextlib.py", line 210, in __aenter__
+(APIServer pid=1)     return await anext(self.gen)
+(APIServer pid=1)            ^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=1)   File "/usr/local/lib/python3.12/dist-packages/vllm/entrypoints/openai/api_server.py", line 100, in build_async_engine_client
+(APIServer pid=1)     async with build_async_engine_client_from_engine_args(
+(APIServer pid=1)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=1)   File "/usr/lib/python3.12/contextlib.py", line 210, in __aenter__
+(APIServer pid=1)     return await anext(self.gen)
+(APIServer pid=1)            ^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=1)   File "/usr/local/lib/python3.12/dist-packages/vllm/entrypoints/openai/api_server.py", line 136, in build_async_engine_client_from_engine_args
+(APIServer pid=1)     async_llm = AsyncLLM.from_vllm_config(
+(APIServer pid=1)                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=1)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/async_llm.py", line 217, in from_vllm_config
+(APIServer pid=1)     return cls(
+(APIServer pid=1)            ^^^^
+(APIServer pid=1)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/async_llm.py", line 146, in __init__
+(APIServer pid=1)     self.engine_core = EngineCoreClient.make_async_mp_client(
+(APIServer pid=1)                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=1)   File "/usr/local/lib/python3.12/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(APIServer pid=1)     return func(*args, **kwargs)
+(APIServer pid=1)            ^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=1)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/core_client.py", line 130, in make_async_mp_client
+(APIServer pid=1)     return AsyncMPClient(*client_args)
+(APIServer pid=1)            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=1)   File "/usr/local/lib/python3.12/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(APIServer pid=1)     return func(*args, **kwargs)
+(APIServer pid=1)            ^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=1)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/core_client.py", line 900, in __init__
+(APIServer pid=1)     super().__init__(
+(APIServer pid=1)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/core_client.py", line 535, in __init__
+(APIServer pid=1)     with launch_core_engines(
+(APIServer pid=1)          ^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=1)   File "/usr/lib/python3.12/contextlib.py", line 144, in __exit__
+(APIServer pid=1)     next(self.gen)
+(APIServer pid=1)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/utils.py", line 1094, in launch_core_engines
+(APIServer pid=1)     wait_for_engine_startup(
+(APIServer pid=1)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/utils.py", line 1153, in wait_for_engine_startup
+(APIServer pid=1)     raise RuntimeError(
+(APIServer pid=1) RuntimeError: Engine core initialization failed. See root cause above. Failed core proc(s): {}
+(APIServer pid=1) INFO 07-11 11:03:40 [utils.py:299] 
+(APIServer pid=1) INFO 07-11 11:03:40 [utils.py:299]        █     █     █▄   ▄█
+(APIServer pid=1) INFO 07-11 11:03:40 [utils.py:299]  ▄▄ ▄█ █     █     █ ▀▄▀ █  version 0.19.2rc1.dev134+gfe9c3d6c5
+(APIServer pid=1) INFO 07-11 11:03:40 [utils.py:299]   █▄█▀ █     █     █     █  model   nvidia/Qwen3.6-35B-A3B-NVFP4
+(APIServer pid=1) INFO 07-11 11:03:40 [utils.py:299]    ▀▀  ▀▀▀▀▀ ▀▀▀▀▀ ▀     ▀
+(APIServer pid=1) INFO 07-11 11:03:40 [utils.py:299] 
+(APIServer pid=1) INFO 07-11 11:03:40 [utils.py:233] non-default args: {'model_tag': 'nvidia/Qwen3.6-35B-A3B-NVFP4', 'model': 'nvidia/Qwen3.6-35B-A3B-NVFP4', 'trust_remote_code': True, 'revision': '491c2f1ea524c639598bf8fa787a93fed5a6fbce', 'max_model_len': 4096, 'enforce_eager': True, 'served_model_name': ['qwen36-35b-a3b-nvfp4'], 'gpu_memory_utilization': 0.85, 'max_num_seqs': 1}
+(APIServer pid=1) Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+(APIServer pid=1) INFO 07-11 11:03:41 [model.py:554] Resolved architecture: Qwen3_5MoeForConditionalGeneration
+(APIServer pid=1) INFO 07-11 11:03:41 [model.py:1685] Using max model len 4096
+(APIServer pid=1) INFO 07-11 11:03:41 [nixl_utils.py:20] Setting UCX_RCACHE_MAX_UNRELEASED to '1024' to avoid a rare memory leak in UCX when using NIXL.
+(APIServer pid=1) INFO 07-11 11:03:41 [nixl_utils.py:32] NIXL is available
+(APIServer pid=1) WARNING 07-11 11:03:41 [modelopt.py:377] Detected ModelOpt fp8 checkpoint (quant_algo=FP8). Please note that the format is experimental and could change.
+(APIServer pid=1) WARNING 07-11 11:03:41 [modelopt.py:1013] Detected ModelOpt NVFP4 checkpoint. Please note that the format is experimental and could change in future.
+(APIServer pid=1) INFO 07-11 11:03:41 [vllm.py:840] Asynchronous scheduling is enabled.
+(APIServer pid=1) WARNING 07-11 11:03:41 [vllm.py:896] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none
+(APIServer pid=1) WARNING 07-11 11:03:41 [vllm.py:907] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.
+(APIServer pid=1) INFO 07-11 11:03:41 [kernel.py:203] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['vllm_c', 'native'])
+(APIServer pid=1) INFO 07-11 11:03:41 [vllm.py:1085] Cudagraph is disabled under eager mode
+(APIServer pid=1) INFO 07-11 11:03:41 [compilation.py:303] Enabled custom fusions: norm_quant, act_quant
+(APIServer pid=1) [transformers] `Qwen2VLImageProcessorFast` is deprecated. The `Fast` suffix for image processors has been removed; use `Qwen2VLImageProcessor` instead.
+(APIServer pid=1) [transformers] The `use_fast` parameter is deprecated and will be removed in a future version. Use `backend="torchvision"` instead of `use_fast=True`, or `backend="pil"` instead of `use_fast=False`.
+INFO 07-11 11:03:53 [nixl_utils.py:32] NIXL is available
+(EngineCore pid=101) INFO 07-11 11:03:53 [core.py:107] Initializing a V1 LLM engine (v0.19.2rc1.dev134+gfe9c3d6c5) with config: model='nvidia/Qwen3.6-35B-A3B-NVFP4', speculative_config=None, tokenizer='nvidia/Qwen3.6-35B-A3B-NVFP4', skip_tokenizer_init=False, tokenizer_mode=auto, revision=491c2f1ea524c639598bf8fa787a93fed5a6fbce, tokenizer_revision=491c2f1ea524c639598bf8fa787a93fed5a6fbce, trust_remote_code=True, dtype=torch.bfloat16, max_seq_len=4096, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, decode_context_parallel_size=1, dcp_comm_backend=ag_rs, disable_custom_all_reduce=False, quantization=modelopt_mixed, quantization_config=None, enforce_eager=True, enable_return_routed_experts=False, kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None, kv_cache_metrics=False, kv_cache_metrics_sample=0.01, cudagraph_metrics=False, enable_layerwise_nvtx_tracing=False, enable_mfu_metrics=False, enable_mm_processor_stats=False, enable_logging_iteration_details=False), seed=0, served_model_name=qwen36-35b-a3b-nvfp4, enable_prefix_caching=False, enable_chunked_prefill=True, pooler_config=None, compilation_config={'mode': <CompilationMode.NONE: 0>, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['all'], 'ir_enable_torch_wrap': False, 'splitting_ops': [], 'compile_mm_encoder': False, 'cudagraph_mm_encoder': False, 'encoder_cudagraph_token_budgets': [], 'encoder_cudagraph_max_vision_items_per_batch': 0, 'encoder_cudagraph_max_frames_per_batch': None, 'compile_sizes': [], 'compile_ranges_endpoints': [2048], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'size_asserts': False, 'alignment_asserts': False, 'scalar_asserts': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': <CUDAGraphMode.NONE: 0>, 'cudagraph_num_of_warmups': 0, 'cudagraph_capture_sizes': [], 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {'fuse_norm_quant': True, 'fuse_act_quant': True, 'fuse_attn_quant': False, 'enable_sp': False, 'fuse_gemm_comms': False, 'fuse_allreduce_rms': False}, 'max_cudagraph_capture_size': 0, 'dynamic_shapes_config': {'type': <DynamicShapesType.BACKED: 'backed'>, 'evaluate_guards': False, 'assume_32_bit_indexing': False}, 'local_cache_dir': None, 'fast_moe_cold_start': False, 'static_all_moe_layers': []}, kernel_config=KernelConfig(ir_op_priority=IrOpPriorityConfig(rms_norm=['vllm_c', 'native']), enable_flashinfer_autotune=True, moe_backend='auto')
+(EngineCore pid=101) [transformers] `Qwen2VLImageProcessorFast` is deprecated. The `Fast` suffix for image processors has been removed; use `Qwen2VLImageProcessor` instead.
+(EngineCore pid=101) INFO 07-11 11:03:54 [parallel_state.py:1402] world_size=1 rank=0 local_rank=0 distributed_init_method=tcp://172.17.0.2:33669 backend=nccl
+(EngineCore pid=101) INFO 07-11 11:03:55 [parallel_state.py:1715] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 0, EP rank 0, EPLB rank N/A
+(EngineCore pid=101) Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+(EngineCore pid=101) [transformers] The `use_fast` parameter is deprecated and will be removed in a future version. Use `backend="torchvision"` instead of `use_fast=True`, or `backend="pil"` instead of `use_fast=False`.
+(EngineCore pid=101) INFO 07-11 11:04:01 [gpu_model_runner.py:4752] Starting to load model nvidia/Qwen3.6-35B-A3B-NVFP4...
+(EngineCore pid=101) INFO 07-11 11:04:01 [cuda.py:423] Using backend AttentionBackendEnum.FLASH_ATTN for vit attention
+(EngineCore pid=101) INFO 07-11 11:04:01 [mm_encoder_attention.py:230] Using AttentionBackendEnum.FLASH_ATTN for MMEncoderAttention.
+(EngineCore pid=101) INFO 07-11 11:04:01 [__init__.py:420] Selected FlashInferFP8ScaledMMLinearKernel for ModelOptFp8LinearMethod
+(EngineCore pid=101) INFO 07-11 11:04:01 [gdn_linear_attn.py:153] Using Triton/FLA GDN prefill kernel
+(EngineCore pid=101) INFO 07-11 11:04:01 [unquantized.py:299] Using FlashInfer CUTLASS Unquantized MoE backend out of potential backends: ['FlashInfer TRTLLM', 'FlashInfer CUTLASS', 'TRITON', 'BATCHED_TRITON'].
+(EngineCore pid=101) INFO 07-11 11:04:01 [cuda.py:368] Using FLASH_ATTN attention backend out of potential backends: ['FLASH_ATTN', 'FLASHINFER', 'TRITON_ATTN', 'FLEX_ATTENTION'].
+(EngineCore pid=101) INFO 07-11 11:04:01 [flash_attn.py:642] Using FlashAttention version 2
+(EngineCore pid=101) INFO 07-11 11:04:04 [weight_utils.py:904] Filesystem type for checkpoints: EXT4. Checkpoint size: 21.82 GiB. Available RAM: 47.32 GiB.
+(EngineCore pid=101) INFO 07-11 11:04:04 [weight_utils.py:927] Auto-prefetch is disabled because the filesystem (EXT4) is not a recognized network FS (NFS/Lustre). If you want to force prefetching, start vLLM with --safetensors-load-strategy=prefetch.
+(EngineCore pid=101) Loading safetensors checkpoint shards:   0% Completed | 0/3 [00:00<?, ?it/s]
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129] EngineCore failed to start.
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129] Traceback (most recent call last):
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/core.py", line 1103, in run_engine_core
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]     engine_core = EngineCoreProc(*args, engine_index=dp_rank, **kwargs)
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]   File "/usr/local/lib/python3.12/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]     return func(*args, **kwargs)
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/core.py", line 869, in __init__
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]     super().__init__(
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/core.py", line 116, in __init__
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]     self.model_executor = executor_class(vllm_config)
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=101) Process EngineCore:
+(EngineCore pid=101) Traceback (most recent call last):
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]   File "/usr/local/lib/python3.12/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]     return func(*args, **kwargs)
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/executor/abstract.py", line 109, in __init__
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]     self._init_executor()
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/executor/uniproc_executor.py", line 52, in _init_executor
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]     self.driver_worker.load_model()
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/worker/gpu_worker.py", line 323, in load_model
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]     self.model_runner.load_model(load_dummy_weights=load_dummy_weights)
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]   File "/usr/local/lib/python3.12/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]     return func(*args, **kwargs)
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/worker/gpu_model_runner.py", line 4768, in load_model
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]     self.model = model_loader.load_model(
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]                  ^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]   File "/usr/local/lib/python3.12/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]     return func(*args, **kwargs)
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/model_loader/base_loader.py", line 64, in load_model
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]     self.load_weights(model, model_config)
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]   File "/usr/local/lib/python3.12/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]     return func(*args, **kwargs)
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/model_loader/default_loader.py", line 381, in load_weights
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]     loaded_weights = model.load_weights(self.get_all_weights(model_config, model))
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/models/qwen3_5.py", line 709, in load_weights
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]     return loader.load_weights(weights, mapper=self.hf_to_vllm_mapper)
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/model_loader/reload/torchao_decorator.py", line 50, in patched_model_load_weights
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]     return original_load_weights(self, weights, *args, **kwargs)
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/models/utils.py", line 355, in load_weights
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]     autoloaded_weights = set(self._load_module("", self.module, weights))
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/models/utils.py", line 302, in _load_module
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]     yield from self._load_module(
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/models/utils.py", line 275, in _load_module
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]     loaded_params = module_load_weights(weights)
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/models/qwen3_5.py", line 549, in load_weights
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]     return loader.load_weights(weights)
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/model_loader/reload/torchao_decorator.py", line 50, in patched_model_load_weights
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]     return original_load_weights(self, weights, *args, **kwargs)
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/models/utils.py", line 355, in load_weights
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]     autoloaded_weights = set(self._load_module("", self.module, weights))
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/models/utils.py", line 302, in _load_module
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]     yield from self._load_module(
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/models/utils.py", line 275, in _load_module
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]     loaded_params = module_load_weights(weights)
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/models/qwen3_5.py", line 410, in load_weights
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]     param = params_dict[name_mapped]
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129]             ~~~~~~~~~~~^^^^^^^^^^^^^
+(EngineCore pid=101) ERROR 07-11 11:04:12 [core.py:1129] KeyError: 'layers.0.mlp.experts.w2_input_scale'
+(EngineCore pid=101)   File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+(EngineCore pid=101)     self.run()
+(EngineCore pid=101)   File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+(EngineCore pid=101)     self._target(*self._args, **self._kwargs)
+(EngineCore pid=101)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/core.py", line 1133, in run_engine_core
+(EngineCore pid=101)     raise e
+(EngineCore pid=101)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/core.py", line 1103, in run_engine_core
+(EngineCore pid=101)     engine_core = EngineCoreProc(*args, engine_index=dp_rank, **kwargs)
+(EngineCore pid=101)                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=101)   File "/usr/local/lib/python3.12/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(EngineCore pid=101)     return func(*args, **kwargs)
+(EngineCore pid=101)            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=101)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/core.py", line 869, in __init__
+(EngineCore pid=101)     super().__init__(
+(EngineCore pid=101)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/core.py", line 116, in __init__
+(EngineCore pid=101)     self.model_executor = executor_class(vllm_config)
+(EngineCore pid=101)                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=101)   File "/usr/local/lib/python3.12/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(EngineCore pid=101)     return func(*args, **kwargs)
+(EngineCore pid=101)            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=101)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/executor/abstract.py", line 109, in __init__
+(EngineCore pid=101)     self._init_executor()
+(EngineCore pid=101)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/executor/uniproc_executor.py", line 52, in _init_executor
+(EngineCore pid=101)     self.driver_worker.load_model()
+(EngineCore pid=101)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/worker/gpu_worker.py", line 323, in load_model
+(EngineCore pid=101)     self.model_runner.load_model(load_dummy_weights=load_dummy_weights)
+(EngineCore pid=101)   File "/usr/local/lib/python3.12/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(EngineCore pid=101)     return func(*args, **kwargs)
+(EngineCore pid=101)            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=101)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/worker/gpu_model_runner.py", line 4768, in load_model
+(EngineCore pid=101)     self.model = model_loader.load_model(
+(EngineCore pid=101)                  ^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=101)   File "/usr/local/lib/python3.12/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(EngineCore pid=101)     return func(*args, **kwargs)
+(EngineCore pid=101)            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=101)   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/model_loader/base_loader.py", line 64, in load_model
+(EngineCore pid=101)     self.load_weights(model, model_config)
+(EngineCore pid=101)   File "/usr/local/lib/python3.12/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(EngineCore pid=101)     return func(*args, **kwargs)
+(EngineCore pid=101)            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=101)   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/model_loader/default_loader.py", line 381, in load_weights
+(EngineCore pid=101)     loaded_weights = model.load_weights(self.get_all_weights(model_config, model))
+(EngineCore pid=101)                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=101)   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/models/qwen3_5.py", line 709, in load_weights
+(EngineCore pid=101)     return loader.load_weights(weights, mapper=self.hf_to_vllm_mapper)
+(EngineCore pid=101)            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=101)   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/model_loader/reload/torchao_decorator.py", line 50, in patched_model_load_weights
+(EngineCore pid=101)     return original_load_weights(self, weights, *args, **kwargs)
+(EngineCore pid=101)            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=101)   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/models/utils.py", line 355, in load_weights
+(EngineCore pid=101)     autoloaded_weights = set(self._load_module("", self.module, weights))
+(EngineCore pid=101)                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=101)   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/models/utils.py", line 302, in _load_module
+(EngineCore pid=101)     yield from self._load_module(
+(EngineCore pid=101)   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/models/utils.py", line 275, in _load_module
+(EngineCore pid=101)     loaded_params = module_load_weights(weights)
+(EngineCore pid=101)                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=101)   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/models/qwen3_5.py", line 549, in load_weights
+(EngineCore pid=101)     return loader.load_weights(weights)
+(EngineCore pid=101)            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=101)   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/model_loader/reload/torchao_decorator.py", line 50, in patched_model_load_weights
+(EngineCore pid=101)     return original_load_weights(self, weights, *args, **kwargs)
+(EngineCore pid=101)            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=101)   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/models/utils.py", line 355, in load_weights
+(EngineCore pid=101)     autoloaded_weights = set(self._load_module("", self.module, weights))
+(EngineCore pid=101)                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=101)   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/models/utils.py", line 302, in _load_module
+(EngineCore pid=101)     yield from self._load_module(
+(EngineCore pid=101)   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/models/utils.py", line 275, in _load_module
+(EngineCore pid=101)     loaded_params = module_load_weights(weights)
+(EngineCore pid=101)                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=101)   File "/usr/local/lib/python3.12/dist-packages/vllm/model_executor/models/qwen3_5.py", line 410, in load_weights
+(EngineCore pid=101)     param = params_dict[name_mapped]
+(EngineCore pid=101)             ~~~~~~~~~~~^^^^^^^^^^^^^
+(EngineCore pid=101) KeyError: 'layers.0.mlp.experts.w2_input_scale'
+(EngineCore pid=101) Loading safetensors checkpoint shards:   0% Completed | 0/3 [00:08<?, ?it/s]
+(EngineCore pid=101) 
+[rank0]:[W711 11:04:12.179408034 ProcessGroupNCCL.cpp:1575] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
+(APIServer pid=1) Traceback (most recent call last):
+(APIServer pid=1)   File "/usr/local/bin/vllm", line 10, in <module>
+(APIServer pid=1)     sys.exit(main())
+(APIServer pid=1)              ^^^^^^
+(APIServer pid=1)   File "/usr/local/lib/python3.12/dist-packages/vllm/entrypoints/cli/main.py", line 75, in main
+(APIServer pid=1)     args.dispatch_function(args)
+(APIServer pid=1)   File "/usr/local/lib/python3.12/dist-packages/vllm/entrypoints/cli/serve.py", line 122, in cmd
+(APIServer pid=1)     uvloop.run(run_server(args))
+(APIServer pid=1)   File "/usr/local/lib/python3.12/dist-packages/uvloop/__init__.py", line 96, in run
+(APIServer pid=1)     return __asyncio.run(
+(APIServer pid=1)            ^^^^^^^^^^^^^^
+(APIServer pid=1)   File "/usr/lib/python3.12/asyncio/runners.py", line 195, in run
+(APIServer pid=1)     return runner.run(main)
+(APIServer pid=1)            ^^^^^^^^^^^^^^^^
+(APIServer pid=1)   File "/usr/lib/python3.12/asyncio/runners.py", line 118, in run
+(APIServer pid=1)     return self._loop.run_until_complete(task)
+(APIServer pid=1)            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=1)   File "uvloop/loop.pyx", line 1518, in uvloop.loop.Loop.run_until_complete
+(APIServer pid=1)   File "/usr/local/lib/python3.12/dist-packages/uvloop/__init__.py", line 48, in wrapper
+(APIServer pid=1)     return await main
+(APIServer pid=1)            ^^^^^^^^^^
+(APIServer pid=1)   File "/usr/local/lib/python3.12/dist-packages/vllm/entrypoints/openai/api_server.py", line 678, in run_server
+(APIServer pid=1)     await run_server_worker(listen_address, sock, args, **uvicorn_kwargs)
+(APIServer pid=1)   File "/usr/local/lib/python3.12/dist-packages/vllm/entrypoints/openai/api_server.py", line 692, in run_server_worker
+(APIServer pid=1)     async with build_async_engine_client(
+(APIServer pid=1)                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=1)   File "/usr/lib/python3.12/contextlib.py", line 210, in __aenter__
+(APIServer pid=1)     return await anext(self.gen)
+(APIServer pid=1)            ^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=1)   File "/usr/local/lib/python3.12/dist-packages/vllm/entrypoints/openai/api_server.py", line 100, in build_async_engine_client
+(APIServer pid=1)     async with build_async_engine_client_from_engine_args(
+(APIServer pid=1)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=1)   File "/usr/lib/python3.12/contextlib.py", line 210, in __aenter__
+(APIServer pid=1)     return await anext(self.gen)
+(APIServer pid=1)            ^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=1)   File "/usr/local/lib/python3.12/dist-packages/vllm/entrypoints/openai/api_server.py", line 136, in build_async_engine_client_from_engine_args
+(APIServer pid=1)     async_llm = AsyncLLM.from_vllm_config(
+(APIServer pid=1)                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=1)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/async_llm.py", line 217, in from_vllm_config
+(APIServer pid=1)     return cls(
+(APIServer pid=1)            ^^^^
+(APIServer pid=1)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/async_llm.py", line 146, in __init__
+(APIServer pid=1)     self.engine_core = EngineCoreClient.make_async_mp_client(
+(APIServer pid=1)                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=1)   File "/usr/local/lib/python3.12/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(APIServer pid=1)     return func(*args, **kwargs)
+(APIServer pid=1)            ^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=1)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/core_client.py", line 130, in make_async_mp_client
+(APIServer pid=1)     return AsyncMPClient(*client_args)
+(APIServer pid=1)            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=1)   File "/usr/local/lib/python3.12/dist-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(APIServer pid=1)     return func(*args, **kwargs)
+(APIServer pid=1)            ^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=1)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/core_client.py", line 900, in __init__
+(APIServer pid=1)     super().__init__(
+(APIServer pid=1)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/core_client.py", line 535, in __init__
+(APIServer pid=1)     with launch_core_engines(
+(APIServer pid=1)          ^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=1)   File "/usr/lib/python3.12/contextlib.py", line 144, in __exit__
+(APIServer pid=1)     next(self.gen)
+(APIServer pid=1)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/utils.py", line 1094, in launch_core_engines
+(APIServer pid=1)     wait_for_engine_startup(
+(APIServer pid=1)   File "/usr/local/lib/python3.12/dist-packages/vllm/v1/engine/utils.py", line 1153, in wait_for_engine_startup
+(APIServer pid=1)     raise RuntimeError(
+(APIServer pid=1) RuntimeError: Engine core initialization failed. See root cause above. Failed core proc(s): {}

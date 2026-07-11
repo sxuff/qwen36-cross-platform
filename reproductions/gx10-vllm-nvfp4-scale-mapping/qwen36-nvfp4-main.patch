@@ -1,0 +1,99 @@
+From 67d306c3eff39bffb654412b637b17e44f45db4a Mon Sep 17 00:00:00 2001
+From: Hermes Agent <hermes-agent@localhost>
+Date: Sat, 11 Jul 2026 11:21:35 +0000
+Subject: [PATCH] Fix exploded NVFP4 expert parameter mapping
+
+---
+ .../test_routed_experts_weight_mapping.py     | 32 +++++++++++++++++++
+ .../layers/fused_moe/routed_experts.py        | 22 +++++++++++++
+ 2 files changed, 54 insertions(+)
+ create mode 100644 tests/model_executor/layers/fused_moe/test_routed_experts_weight_mapping.py
+
+diff --git a/tests/model_executor/layers/fused_moe/test_routed_experts_weight_mapping.py b/tests/model_executor/layers/fused_moe/test_routed_experts_weight_mapping.py
+new file mode 100644
+index 000000000..8683d7e88
+--- /dev/null
++++ b/tests/model_executor/layers/fused_moe/test_routed_experts_weight_mapping.py
+@@ -0,0 +1,32 @@
++# SPDX-License-Identifier: Apache-2.0
++# SPDX-FileCopyrightText: Copyright contributors to the vLLM project
++
++from vllm.model_executor.layers.fused_moe.routed_experts import (
++    _resolve_expert_param_name,
++)
++
++
++def test_resolve_nvfp4_per_expert_checkpoint_names():
++    parameter_names = {
++        "w2_weight_packed",
++        "w2_weight_scale",
++        "w2_weight_global_scale",
++        "w2_input_global_scale",
++    }
++
++    assert (
++        _resolve_expert_param_name("w2_input_scale", parameter_names)
++        == "w2_input_global_scale"
++    )
++    assert (
++        _resolve_expert_param_name("w2_weight_scale_2", parameter_names)
++        == "w2_weight_global_scale"
++    )
++    assert (
++        _resolve_expert_param_name("w2_weight", parameter_names)
++        == "w2_weight_packed"
++    )
++    assert (
++        _resolve_expert_param_name("w2_weight_scale", parameter_names)
++        == "w2_weight_scale"
++    )
+diff --git a/vllm/model_executor/layers/fused_moe/routed_experts.py b/vllm/model_executor/layers/fused_moe/routed_experts.py
+index 80e4064ea..bba58672b 100644
+--- a/vllm/model_executor/layers/fused_moe/routed_experts.py
++++ b/vllm/model_executor/layers/fused_moe/routed_experts.py
+@@ -33,6 +33,26 @@ if TYPE_CHECKING:
+ logger = init_logger(__name__)
+ 
+ 
++def _resolve_expert_param_name(
++    param_name: str, parameter_names: set[str]
++) -> str:
++    if param_name in parameter_names:
++        return param_name
++
++    checkpoint_suffix_to_param_suffix = {
++        "_input_scale": "_input_global_scale",
++        "_weight_scale_2": "_weight_global_scale",
++        "_weight": "_weight_packed",
++    }
++    for checkpoint_suffix, param_suffix in checkpoint_suffix_to_param_suffix.items():
++        if param_name.endswith(checkpoint_suffix):
++            candidate = f"{param_name[: -len(checkpoint_suffix)]}{param_suffix}"
++            if candidate in parameter_names:
++                return candidate
++
++    return param_name
++
++
+ class FusedMoeWeightScaleSupported(Enum):
+     TENSOR = "tensor"
+     CHANNEL = "channel"
+@@ -870,6 +890,7 @@ class RoutedExperts(PluggableLayer):
+         self, weights: Iterable[tuple[str, torch.Tensor]]
+     ) -> Iterable[str]:
+         expert_mapping = self.get_expert_mapping(include_fused=True)
++        parameter_names = set(self._parameters)
+         unpadded_hidden = self.moe_config.hidden_dim_unpadded
+         for expert_name, loaded_weight in weights:
+             qual_name = f"{self.layer_name}.{expert_name}"
+@@ -884,6 +905,7 @@ class RoutedExperts(PluggableLayer):
+                 matched = True
+                 weight_name = qual_name.replace(weight_name, param_name)
+                 param_name = weight_name.removeprefix(f"{self.layer_name}.")
++                param_name = _resolve_expert_param_name(param_name, parameter_names)
+                 param = getattr(self, param_name)
+                 if is_fused:
+                     # w1 and w3 share one fused tensor; use a local copy so the
+-- 
+2.34.1
+

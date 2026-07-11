@@ -1,0 +1,21 @@
+FROM vllm/vllm-openai:cu130-nightly
+
+WORKDIR /workspace/vllm
+COPY . /workspace/vllm
+ENV VLLM_TARGET_DEVICE=cuda \
+    MAX_JOBS=4 \
+    NVCC_THREADS=1 \
+    SETUPTOOLS_SCM_PRETEND_VERSION=0.24.0.dev0 \
+    SETUPTOOLS_SCM_PRETEND_VERSION_FOR_VLLM=0.24.0.dev0
+RUN apt-get update && apt-get install -y --no-install-recommends git && rm -rf /var/lib/apt/lists/*
+RUN ln -sf /usr/local/cuda/targets/sbsa-linux/lib/libnvrtc.so.13 \
+      /usr/local/cuda/targets/sbsa-linux/lib/libnvrtc.so && \
+    cp -a /usr/local/lib/python3.12/dist-packages/nvidia/cu13/include/. \
+      /usr/local/cuda/include/ && \
+    ln -sf /usr/local/lib/python3.12/dist-packages/nvidia/cu13/lib/libcublas.so.13 \
+      /usr/local/cuda/targets/sbsa-linux/lib/libcublas.so
+RUN python3 -m pip install --no-cache-dir \
+      'setuptools>=77.0.3,<81.0.0' setuptools-scm 'setuptools-rust>=1.9.0' \
+      'cmake>=3.26.1' ninja packaging wheel jinja2
+RUN python3 -m pip install --no-build-isolation --no-deps -e .
+ENTRYPOINT ["vllm", "serve"]

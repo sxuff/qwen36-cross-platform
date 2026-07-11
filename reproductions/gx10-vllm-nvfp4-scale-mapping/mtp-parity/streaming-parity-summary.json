@@ -1,0 +1,73 @@
+{
+  "before": {
+    "spec_decode_num_draft_tokens_total": 0.0,
+    "spec_decode_num_accepted_tokens_total": 0.0
+  },
+  "after": {
+    "spec_decode_num_draft_tokens_total": 930.0,
+    "spec_decode_num_accepted_tokens_total": 900.0
+  },
+  "delta": {
+    "spec_decode_num_draft_tokens_total": 930.0,
+    "spec_decode_num_accepted_tokens_total": 900.0
+  },
+  "rows": [
+    {
+      "index": 1,
+      "equal": true,
+      "nonstream_sha256": "8764123b604a0e59b75a35f447a883d2e7421ce66ae2f72cfdf8e28386f4e6dd",
+      "stream_sha256": "8764123b604a0e59b75a35f447a883d2e7421ce66ae2f72cfdf8e28386f4e6dd",
+      "nonstream_tokens": 120,
+      "stream_tokens": 120,
+      "nonstream_elapsed": 4.332918090745807,
+      "stream_elapsed": 1.6251835776492953,
+      "stream_ttft": 0.15219707693904638
+    },
+    {
+      "index": 2,
+      "equal": true,
+      "nonstream_sha256": "8764123b604a0e59b75a35f447a883d2e7421ce66ae2f72cfdf8e28386f4e6dd",
+      "stream_sha256": "8764123b604a0e59b75a35f447a883d2e7421ce66ae2f72cfdf8e28386f4e6dd",
+      "nonstream_tokens": 120,
+      "stream_tokens": 120,
+      "nonstream_elapsed": 1.6225138874724507,
+      "stream_elapsed": 1.6098042195662856,
+      "stream_ttft": 0.13523175846785307
+    },
+    {
+      "index": 3,
+      "equal": true,
+      "nonstream_sha256": "8764123b604a0e59b75a35f447a883d2e7421ce66ae2f72cfdf8e28386f4e6dd",
+      "stream_sha256": "8764123b604a0e59b75a35f447a883d2e7421ce66ae2f72cfdf8e28386f4e6dd",
+      "nonstream_tokens": 120,
+      "stream_tokens": 120,
+      "nonstream_elapsed": 1.6225640922784805,
+      "stream_elapsed": 1.6059319414198399,
+      "stream_ttft": 0.13414864800870419
+    },
+    {
+      "index": 4,
+      "equal": true,
+      "nonstream_sha256": "8764123b604a0e59b75a35f447a883d2e7421ce66ae2f72cfdf8e28386f4e6dd",
+      "stream_sha256": "8764123b604a0e59b75a35f447a883d2e7421ce66ae2f72cfdf8e28386f4e6dd",
+      "nonstream_tokens": 120,
+      "stream_tokens": 120,
+      "nonstream_elapsed": 1.6313690096139908,
+      "stream_elapsed": 1.68224954046309,
+      "stream_ttft": 0.13318060711026192
+    },
+    {
+      "index": 5,
+      "equal": true,
+      "nonstream_sha256": "8764123b604a0e59b75a35f447a883d2e7421ce66ae2f72cfdf8e28386f4e6dd",
+      "stream_sha256": "8764123b604a0e59b75a35f447a883d2e7421ce66ae2f72cfdf8e28386f4e6dd",
+      "nonstream_tokens": 120,
+      "stream_tokens": 120,
+      "nonstream_elapsed": 1.6135050700977445,
+      "stream_elapsed": 1.6194095462560654,
+      "stream_ttft": 0.1345973564311862
+    }
+  ],
+  "all_equal": true,
+  "all_hashes_equal": true
+}

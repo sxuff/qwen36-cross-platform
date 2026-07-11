@@ -1,0 +1,38 @@
+{
+  "id": "chatcmpl-b7715d3ad7b13c79",
+  "object": "chat.completion",
+  "created": 1783787453,
+  "model": "qwen36-35b-a3b-nvfp4-mtp",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "```python\ndef get_first_100_primes() -> list[int]:\n    primes: list[int] = []\n    num: int = 2\n    while len(primes) < 100:\n        is_prime: bool = True\n        for i in range(2, int(num ** 0.5) + 1):\n            if num % i == 0:\n                is_prime = False\n                break\n        if is_prime:\n            primes.append(num)\n        num += 1\n    return primes\n```",
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "reasoning": null
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "stop_reason": null,
+      "token_ids": null,
+      "routed_experts": null
+    }
+  ],
+  "service_tier": null,
+  "system_fingerprint": "vllm-0.24.0.dev0-a4000c39",
+  "usage": {
+    "prompt_tokens": 34,
+    "total_tokens": 154,
+    "completion_tokens": 120,
+    "prompt_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "prompt_text": null,
+  "kv_transfer_params": null,
+  "metrics": null
+}

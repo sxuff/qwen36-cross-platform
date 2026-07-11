@@ -1,0 +1,708 @@
+{
+  "$defs": {
+    "Timing": {
+      "additionalProperties": false,
+      "properties": {
+        "decode_ms": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Decode Ms"
+        },
+        "end_to_end_ms": {
+          "title": "End To End Ms",
+          "type": "number"
+        },
+        "first_token_ns": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "First Token Ns"
+        },
+        "prompt_ms": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Prompt Ms"
+        },
+        "request_start_ns": {
+          "title": "Request Start Ns",
+          "type": "integer"
+        },
+        "response_end_ns": {
+          "title": "Response End Ns",
+          "type": "integer"
+        },
+        "ttft_ms": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Ttft Ms"
+        }
+      },
+      "required": [
+        "request_start_ns",
+        "first_token_ns",
+        "response_end_ns",
+        "ttft_ms",
+        "prompt_ms",
+        "decode_ms",
+        "end_to_end_ms"
+      ],
+      "title": "Timing",
+      "type": "object"
+    },
+    "Usage": {
+      "additionalProperties": false,
+      "properties": {
+        "aggregate_tokens_per_second": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Aggregate Tokens Per Second"
+        },
+        "completion_tokens": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Completion Tokens"
+        },
+        "decode_tokens_per_second": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Decode Tokens Per Second"
+        },
+        "prompt_tokens": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Prompt Tokens"
+        },
+        "prompt_tokens_per_second": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Prompt Tokens Per Second"
+        },
+        "total_tokens": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Total Tokens"
+        }
+      },
+      "title": "Usage",
+      "type": "object"
+    }
+  },
+  "$id": "https://local.invalid/qwen36/result-v1.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Generated from qwen36_bench.models.ResultRecord; JSONL has one object per line.",
+  "properties": {
+    "aggregate_tokens_per_second": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Aggregate Tokens Per Second"
+    },
+    "average_accepted_draft_length": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Average Accepted Draft Length"
+    },
+    "average_power_watts": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Average Power Watts"
+    },
+    "cache_state": {
+      "enum": [
+        "cold_load",
+        "cold_prompt",
+        "warm_prefix"
+      ],
+      "title": "Cache State",
+      "type": "string"
+    },
+    "completed_at": {
+      "title": "Completed At",
+      "type": "string"
+    },
+    "concurrency": {
+      "exclusiveMinimum": 0,
+      "title": "Concurrency",
+      "type": "integer"
+    },
+    "config_sha256": {
+      "title": "Config Sha256",
+      "type": "string"
+    },
+    "context_tokens": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Context Tokens"
+    },
+    "correctness_status": {
+      "enum": [
+        "pass",
+        "fail",
+        "not_evaluated",
+        "error"
+      ],
+      "title": "Correctness Status",
+      "type": "string"
+    },
+    "decode_tokens_per_second": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Decode Tokens Per Second"
+    },
+    "energy_per_output_token": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Energy Per Output Token"
+    },
+    "environment_path": {
+      "title": "Environment Path",
+      "type": "string"
+    },
+    "error": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Error"
+    },
+    "error_message": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Error Message"
+    },
+    "error_type": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Error Type"
+    },
+    "finish_reason": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Finish Reason"
+    },
+    "full_launch_command": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Full Launch Command"
+    },
+    "generated_tokens": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Generated Tokens"
+    },
+    "kv_cache_enabled": {
+      "anyOf": [
+        {
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Kv Cache Enabled"
+    },
+    "metric_scope": {
+      "const": "per_request",
+      "default": "per_request",
+      "title": "Metric Scope",
+      "type": "string"
+    },
+    "model": {
+      "title": "Model",
+      "type": "string"
+    },
+    "model_id": {
+      "title": "Model Id",
+      "type": "string"
+    },
+    "model_revision": {
+      "title": "Model Revision",
+      "type": "string"
+    },
+    "mtp_acceptance_rate": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Mtp Acceptance Rate"
+    },
+    "mtp_accepted": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Mtp Accepted"
+    },
+    "mtp_enabled": {
+      "anyOf": [
+        {
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Mtp Enabled"
+    },
+    "mtp_proposed": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Mtp Proposed"
+    },
+    "output_corrupted": {
+      "title": "Output Corrupted",
+      "type": "boolean"
+    },
+    "output_text": {
+      "title": "Output Text",
+      "type": "string"
+    },
+    "peak_memory_gb": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Peak Memory Gb"
+    },
+    "per_request_decode_tokens_per_second": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Per Request Decode Tokens Per Second"
+    },
+    "per_request_end_to_end_seconds": {
+      "title": "Per Request End To End Seconds",
+      "type": "number"
+    },
+    "per_request_ttft_seconds": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Per Request Ttft Seconds"
+    },
+    "platform_id": {
+      "title": "Platform Id",
+      "type": "string"
+    },
+    "prefill_tokens_per_second": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Prefill Tokens Per Second"
+    },
+    "prompt_sha256": {
+      "title": "Prompt Sha256",
+      "type": "string"
+    },
+    "prompt_text": {
+      "title": "Prompt Text",
+      "type": "string"
+    },
+    "prompt_tokens": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Prompt Tokens"
+    },
+    "quality_score": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Quality Score"
+    },
+    "quality_task": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Quality Task"
+    },
+    "quantization": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Quantization"
+    },
+    "raw_response": {
+      "anyOf": [
+        {
+          "additionalProperties": true,
+          "type": "object"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Raw Response"
+    },
+    "repetition": {
+      "title": "Repetition",
+      "type": "integer"
+    },
+    "retry_count": {
+      "minimum": 0,
+      "title": "Retry Count",
+      "type": "integer"
+    },
+    "retry_reason": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Retry Reason"
+    },
+    "run_id": {
+      "title": "Run Id",
+      "type": "string"
+    },
+    "runtime": {
+      "title": "Runtime",
+      "type": "string"
+    },
+    "runtime_revision": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Runtime Revision"
+    },
+    "sample_id": {
+      "title": "Sample Id",
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "1.0",
+      "default": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "seed": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Seed"
+    },
+    "sequence": {
+      "minimum": 0,
+      "title": "Sequence",
+      "type": "integer"
+    },
+    "started_at": {
+      "title": "Started At",
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "complete",
+        "error"
+      ],
+      "title": "Status",
+      "type": "string"
+    },
+    "system": {
+      "title": "System",
+      "type": "string"
+    },
+    "tags": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "title": "Tags",
+      "type": "object"
+    },
+    "task_category": {
+      "default": "performance",
+      "enum": [
+        "coding",
+        "tools",
+        "retrieval",
+        "puzzle",
+        "performance"
+      ],
+      "title": "Task Category",
+      "type": "string"
+    },
+    "timestamp": {
+      "title": "Timestamp",
+      "type": "string"
+    },
+    "timing": {
+      "$ref": "#/$defs/Timing"
+    },
+    "ttft_seconds": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Ttft Seconds"
+    },
+    "usage": {
+      "$ref": "#/$defs/Usage"
+    }
+  },
+  "required": [
+    "run_id",
+    "timestamp",
+    "system",
+    "model_id",
+    "model_revision",
+    "quantization",
+    "runtime",
+    "runtime_revision",
+    "mtp_enabled",
+    "context_tokens",
+    "concurrency",
+    "seed",
+    "prompt_tokens",
+    "generated_tokens",
+    "ttft_seconds",
+    "prefill_tokens_per_second",
+    "decode_tokens_per_second",
+    "aggregate_tokens_per_second",
+    "peak_memory_gb",
+    "average_power_watts",
+    "energy_per_output_token",
+    "mtp_proposed",
+    "mtp_accepted",
+    "mtp_acceptance_rate",
+    "quality_task",
+    "quality_score",
+    "correctness_status",
+    "error",
+    "full_launch_command",
+    "cache_state",
+    "per_request_ttft_seconds",
+    "per_request_decode_tokens_per_second",
+    "per_request_end_to_end_seconds",
+    "output_corrupted",
+    "retry_count",
+    "retry_reason",
+    "kv_cache_enabled",
+    "average_accepted_draft_length",
+    "sample_id",
+    "sequence",
+    "status",
+    "started_at",
+    "completed_at",
+    "config_sha256",
+    "platform_id",
+    "model",
+    "prompt_sha256",
+    "prompt_text",
+    "raw_response",
+    "output_text",
+    "finish_reason",
+    "timing",
+    "usage",
+    "repetition",
+    "environment_path"
+  ],
+  "title": "ResultRecord",
+  "type": "object"
+}
