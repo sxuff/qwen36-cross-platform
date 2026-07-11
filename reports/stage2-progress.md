@@ -69,3 +69,33 @@ Each seed passed exact retrieval, conflicting current-vs-obsolete distractors, m
 5. A not-present scoring contract must be explicit in the prompt.
 6. MTP performance is backend-dependent even with identical acceptance quality and artifacts.
 7. Failed fixture designs remain in raw evidence and are not silently replaced.
+
+## NVFP4 and MLX screening
+
+### GX10 official NVIDIA NVFP4, Marlin fallback
+
+Three seeds per configuration. Both MTP variants passed 3/3 atomic coding checks and 12/12 retrieval checks.
+
+| Suite/metric | MTP off | MTP on |
+|---|---:|---:|
+| Coding median decode | 29.84 tok/s | 89.17 tok/s |
+| Coding median E2E | 22.02 s | 7.98 s |
+| Tool validity | 8/9 | 6/9 |
+| Retrieval | 12/12 | 12/12 |
+
+MTP produced a large speed gain while preserving executable coding and retrieval quality. Tool envelope validity was less stable: MTP-off omitted the top-level `tool_calls` wrapper in one multi-turn seed, while MTP-on omitted it in all three. The semantic tool and arguments remained correct.
+
+### M2 Max MLX 4-bit
+
+- Atomic coding: 3/3, median 76.01 tok/s, median 9.08 s E2E.
+- Tool validity: 6/9. Every multi-turn response omitted the top-level `tool_calls` wrapper.
+- Retrieval: 12/12.
+
+### M2 Max MLX 3-bit
+
+- Atomic coding: 0/3. Every output contained a class-scope `self` reference and failed collection with `NameError`.
+- Tool validity: 3/9. Parallel calls chose the correct tools but copied the entire instruction into the event title; multi-turn calls omitted the top-level wrapper.
+- Retrieval: 9/12. Exact answers were correct, but citations were emitted as `"[d17]"` instead of `"d17"` in every seed.
+- Median coding decode was 67.15 tok/s, but this speed is not Pareto-relevant because executable quality failed.
+
+MLX 3-bit is therefore dominated by MLX 4-bit in the current Stage 2 screen: slower observed coding decode and materially worse executable/tool/retrieval correctness.

@@ -58,6 +58,7 @@ def main() -> None:
         if config.get("tags", {}).get("suite") not in {
             "stage2-screening",
             "stage2-atomic-coding",
+            "stage2-coding",
         }:
             continue
         result_path = config_path.with_name("results.jsonl")
