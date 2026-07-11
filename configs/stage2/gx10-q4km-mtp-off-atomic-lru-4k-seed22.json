@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "name": "stage2-gx10-q4km-mtp-off-atomic-lru-4k-seed22",
+  "model": "Qwen/Qwen3.6-35B-A3B",
+  "served_model": "Qwen_Qwen3.6-35B-A3B-Q4_K_M.gguf",
+  "model_revision": "995ad96eacd98c81ed38be0c5b274b04031597b0",
+  "platform_id": "asus-ascent-gx10-gb10",
+  "quantization": "GGUF Q4_K_M imatrix, llama.cpp b9222 conversion",
+  "runtime": "llama.cpp CUDA",
+  "runtime_revision": "9a532ae",
+  "mtp_enabled": false,
+  "context_tokens": 4096,
+  "full_launch_command": "llama-server -m ~/Models/Qwen3.6-GGUF/Qwen_Qwen3.6-35B-A3B-Q4_K_M.gguf -c 4096 -ngl 99 -np 1 --no-cache-prompt --no-cache-idle-slots --cache-ram 0 --host 0.0.0.0 --port 8000 --jinja --chat-template-kwargs '{\"enable_thinking\":false}'",
+  "kv_cache_enabled": true,
+  "endpoint": {
+    "base_url": "http://gx10.tailnet.invalid:8000/v1",
+    "api_key_env": "OPENAI_API_KEY",
+    "timeout_seconds": 300
+  },
+  "generation": {
+    "max_tokens": 768,
+    "temperature": 0,
+    "top_p": 1,
+    "seed": 22,
+    "extra_body": {
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      }
+    }
+  },
+  "workload": {
+    "prompts": [
+      "Return one Python code block implementing only an LRUCache class. Requirements: generic type hints; positive integer capacity validation; O(1) get and put; get returns None when absent; access refreshes recency; insertion evicts the least recently used key; updating refreshes recency; delete returns bool; support `key in cache` and len(cache). Do not include tests or explanation."
+    ],
+    "concurrency": 1,
+    "repetitions": 1,
+    "warmup_repetitions": 1,
+    "cache_state": "cold_prompt"
+  },
+  "tags": {
+    "suite": "stage2-atomic-coding",
+    "device": "gx10",
+    "artifact_revision": "5c2410d71524f4f72b023ce8daf7a80528226d5f",
+    "thinking": "disabled",
+    "quantizer": "bartowski",
+    "imatrix": "true",
+    "cuda_arch": "121",
+    "server_prompt_cache": "fully_disabled_and_single_slot_due_to_b9222_common_context_seq_rm_crash",
+    "stage": "2",
+    "seed": "22",
+    "context_label": "4k",
+    "quality_task": "coding-lru-atomic-v1",
+    "mtp": "off"
+  }
+}

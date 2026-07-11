@@ -55,7 +55,10 @@ def main() -> None:
     reports = []
     for config_path in sorted((ROOT / "raw-results").glob("run-*/config.resolved.json")):
         config = json.loads(config_path.read_text())
-        if config.get("tags", {}).get("suite") != "stage2-screening":
+        if config.get("tags", {}).get("suite") not in {
+            "stage2-screening",
+            "stage2-atomic-coding",
+        }:
             continue
         result_path = config_path.with_name("results.jsonl")
         result = json.loads(result_path.read_text().splitlines()[0])

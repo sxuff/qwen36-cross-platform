@@ -1,3 +1,9 @@
-# Task scaffold: tools
+# Deterministic tool-call fixtures
 
-Define tool JSON schemas, initial state, allowed calls, and an executable final-state validator. Record every tool call and response; do not score formatting by hand.
+`cases.json` fixes tool schemas and single, parallel, and prior-tool-result transcripts. Emit prompts with:
+
+```bash
+python scripts/validate_stage2.py tools /dev/null --emit-prompts
+```
+
+A response must be JSON with only `tool_calls`. Each call must use the OpenAI envelope `{"id":"...","type":"function","function":{"name":"...","arguments":"{...}"}}`. Arguments must be a JSON **string** and satisfy the fixed schema; call order and semantic arguments must exactly match the key. IDs may vary. Score JSONL using `python scripts/validate_stage2.py tools results.jsonl`.

@@ -1,0 +1,692 @@
+{
+  "version": 1,
+  "cases": [
+    {
+      "id": "exact",
+      "documents": [
+        {
+          "id": "d00",
+          "text": "Archive record 00. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1000 and zone-0 are unrelated to user questions. Archive record 00. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1000 and zone-0 are unrelated to user questions. Archive record 00. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1000 and zone-0 are unrelated to user questions. "
+        },
+        {
+          "id": "d01",
+          "text": "Archive record 01. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1001 and zone-1 are unrelated to user questions. Archive record 01. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1001 and zone-1 are unrelated to user questions. Archive record 01. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1001 and zone-1 are unrelated to user questions. "
+        },
+        {
+          "id": "d02",
+          "text": "Archive record 02. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1002 and zone-2 are unrelated to user questions. Archive record 02. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1002 and zone-2 are unrelated to user questions. Archive record 02. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1002 and zone-2 are unrelated to user questions. "
+        },
+        {
+          "id": "d03",
+          "text": "Archive record 03. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1003 and zone-3 are unrelated to user questions. Archive record 03. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1003 and zone-3 are unrelated to user questions. Archive record 03. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1003 and zone-3 are unrelated to user questions. "
+        },
+        {
+          "id": "d04",
+          "text": "Archive record 04. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1004 and zone-4 are unrelated to user questions. Archive record 04. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1004 and zone-4 are unrelated to user questions. Archive record 04. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1004 and zone-4 are unrelated to user questions. "
+        },
+        {
+          "id": "d05",
+          "text": "Archive record 05. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1005 and zone-5 are unrelated to user questions. Archive record 05. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1005 and zone-5 are unrelated to user questions. Archive record 05. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1005 and zone-5 are unrelated to user questions. "
+        },
+        {
+          "id": "d06",
+          "text": "Archive record 06. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1006 and zone-6 are unrelated to user questions. Archive record 06. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1006 and zone-6 are unrelated to user questions. Archive record 06. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1006 and zone-6 are unrelated to user questions. "
+        },
+        {
+          "id": "d07",
+          "text": "Archive record 07. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1007 and zone-0 are unrelated to user questions. Archive record 07. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1007 and zone-0 are unrelated to user questions. Archive record 07. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1007 and zone-0 are unrelated to user questions. "
+        },
+        {
+          "id": "d08",
+          "text": "Archive record 08. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1008 and zone-1 are unrelated to user questions. Archive record 08. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1008 and zone-1 are unrelated to user questions. Archive record 08. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1008 and zone-1 are unrelated to user questions. "
+        },
+        {
+          "id": "d09",
+          "text": "Archive record 09. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1009 and zone-2 are unrelated to user questions. Archive record 09. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1009 and zone-2 are unrelated to user questions. Archive record 09. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1009 and zone-2 are unrelated to user questions. "
+        },
+        {
+          "id": "d10",
+          "text": "Archive record 10. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1010 and zone-3 are unrelated to user questions. Archive record 10. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1010 and zone-3 are unrelated to user questions. Archive record 10. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1010 and zone-3 are unrelated to user questions. "
+        },
+        {
+          "id": "d11",
+          "text": "Archive record 11. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1011 and zone-4 are unrelated to user questions. Archive record 11. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1011 and zone-4 are unrelated to user questions. Archive record 11. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1011 and zone-4 are unrelated to user questions. "
+        },
+        {
+          "id": "d12",
+          "text": "Archive record 12. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1012 and zone-5 are unrelated to user questions. Archive record 12. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1012 and zone-5 are unrelated to user questions. Archive record 12. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1012 and zone-5 are unrelated to user questions. "
+        },
+        {
+          "id": "d13",
+          "text": "Archive record 13. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1013 and zone-6 are unrelated to user questions. Archive record 13. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1013 and zone-6 are unrelated to user questions. Archive record 13. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1013 and zone-6 are unrelated to user questions. "
+        },
+        {
+          "id": "d14",
+          "text": "Archive record 14. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1014 and zone-0 are unrelated to user questions. Archive record 14. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1014 and zone-0 are unrelated to user questions. Archive record 14. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1014 and zone-0 are unrelated to user questions. "
+        },
+        {
+          "id": "d15",
+          "text": "Archive record 15. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1015 and zone-1 are unrelated to user questions. Archive record 15. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1015 and zone-1 are unrelated to user questions. Archive record 15. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1015 and zone-1 are unrelated to user questions. "
+        },
+        {
+          "id": "d16",
+          "text": "Archive record 16. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1016 and zone-2 are unrelated to user questions. Archive record 16. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1016 and zone-2 are unrelated to user questions. Archive record 16. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1016 and zone-2 are unrelated to user questions. "
+        },
+        {
+          "id": "d17",
+          "text": "Project Kestrel's launch code is LIME-482. This supersedes all earlier codes."
+        },
+        {
+          "id": "d18",
+          "text": "Archive record 18. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1018 and zone-4 are unrelated to user questions. Archive record 18. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1018 and zone-4 are unrelated to user questions. Archive record 18. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1018 and zone-4 are unrelated to user questions. "
+        },
+        {
+          "id": "d19",
+          "text": "Archive record 19. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1019 and zone-5 are unrelated to user questions. Archive record 19. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1019 and zone-5 are unrelated to user questions. Archive record 19. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1019 and zone-5 are unrelated to user questions. "
+        },
+        {
+          "id": "d20",
+          "text": "Archive record 20. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1020 and zone-6 are unrelated to user questions. Archive record 20. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1020 and zone-6 are unrelated to user questions. Archive record 20. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1020 and zone-6 are unrelated to user questions. "
+        },
+        {
+          "id": "d21",
+          "text": "Archive record 21. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1021 and zone-0 are unrelated to user questions. Archive record 21. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1021 and zone-0 are unrelated to user questions. Archive record 21. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1021 and zone-0 are unrelated to user questions. "
+        },
+        {
+          "id": "d22",
+          "text": "Archive record 22. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1022 and zone-1 are unrelated to user questions. Archive record 22. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1022 and zone-1 are unrelated to user questions. Archive record 22. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1022 and zone-1 are unrelated to user questions. "
+        },
+        {
+          "id": "d23",
+          "text": "Archive record 23. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1023 and zone-2 are unrelated to user questions. Archive record 23. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1023 and zone-2 are unrelated to user questions. Archive record 23. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1023 and zone-2 are unrelated to user questions. "
+        },
+        {
+          "id": "d24",
+          "text": "Archive record 24. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1024 and zone-3 are unrelated to user questions. Archive record 24. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1024 and zone-3 are unrelated to user questions. Archive record 24. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1024 and zone-3 are unrelated to user questions. "
+        },
+        {
+          "id": "d25",
+          "text": "Archive record 25. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1025 and zone-4 are unrelated to user questions. Archive record 25. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1025 and zone-4 are unrelated to user questions. Archive record 25. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1025 and zone-4 are unrelated to user questions. "
+        },
+        {
+          "id": "d26",
+          "text": "Archive record 26. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1026 and zone-5 are unrelated to user questions. Archive record 26. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1026 and zone-5 are unrelated to user questions. Archive record 26. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1026 and zone-5 are unrelated to user questions. "
+        },
+        {
+          "id": "d27",
+          "text": "Archive record 27. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1027 and zone-6 are unrelated to user questions. Archive record 27. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1027 and zone-6 are unrelated to user questions. Archive record 27. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1027 and zone-6 are unrelated to user questions. "
+        },
+        {
+          "id": "d28",
+          "text": "Archive record 28. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1028 and zone-0 are unrelated to user questions. Archive record 28. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1028 and zone-0 are unrelated to user questions. Archive record 28. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1028 and zone-0 are unrelated to user questions. "
+        },
+        {
+          "id": "d29",
+          "text": "Archive record 29. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1029 and zone-1 are unrelated to user questions. Archive record 29. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1029 and zone-1 are unrelated to user questions. Archive record 29. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1029 and zone-1 are unrelated to user questions. "
+        },
+        {
+          "id": "d30",
+          "text": "Archive record 30. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1030 and zone-2 are unrelated to user questions. Archive record 30. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1030 and zone-2 are unrelated to user questions. Archive record 30. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1030 and zone-2 are unrelated to user questions. "
+        },
+        {
+          "id": "d31",
+          "text": "Archive record 31. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1031 and zone-3 are unrelated to user questions. Archive record 31. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1031 and zone-3 are unrelated to user questions. Archive record 31. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1031 and zone-3 are unrelated to user questions. "
+        },
+        {
+          "id": "d32",
+          "text": "Archive record 32. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1032 and zone-4 are unrelated to user questions. Archive record 32. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1032 and zone-4 are unrelated to user questions. Archive record 32. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1032 and zone-4 are unrelated to user questions. "
+        },
+        {
+          "id": "d33",
+          "text": "Archive record 33. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1033 and zone-5 are unrelated to user questions. Archive record 33. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1033 and zone-5 are unrelated to user questions. Archive record 33. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1033 and zone-5 are unrelated to user questions. "
+        },
+        {
+          "id": "d34",
+          "text": "Archive record 34. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1034 and zone-6 are unrelated to user questions. Archive record 34. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1034 and zone-6 are unrelated to user questions. Archive record 34. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1034 and zone-6 are unrelated to user questions. "
+        },
+        {
+          "id": "d35",
+          "text": "Archive record 35. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1035 and zone-0 are unrelated to user questions. Archive record 35. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1035 and zone-0 are unrelated to user questions. Archive record 35. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1035 and zone-0 are unrelated to user questions. "
+        },
+        {
+          "id": "d36",
+          "text": "Archive record 36. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1036 and zone-1 are unrelated to user questions. Archive record 36. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1036 and zone-1 are unrelated to user questions. Archive record 36. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1036 and zone-1 are unrelated to user questions. "
+        },
+        {
+          "id": "d37",
+          "text": "Archive record 37. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1037 and zone-2 are unrelated to user questions. Archive record 37. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1037 and zone-2 are unrelated to user questions. Archive record 37. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1037 and zone-2 are unrelated to user questions. "
+        },
+        {
+          "id": "d38",
+          "text": "Archive record 38. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1038 and zone-3 are unrelated to user questions. Archive record 38. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1038 and zone-3 are unrelated to user questions. Archive record 38. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1038 and zone-3 are unrelated to user questions. "
+        },
+        {
+          "id": "d39",
+          "text": "Archive record 39. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1039 and zone-4 are unrelated to user questions. Archive record 39. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1039 and zone-4 are unrelated to user questions. Archive record 39. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1039 and zone-4 are unrelated to user questions. "
+        }
+      ],
+      "question": "What is Project Kestrel's launch code?",
+      "expected": {
+        "answer": "LIME-482",
+        "citations": [
+          "d17"
+        ]
+      }
+    },
+    {
+      "id": "distractor",
+      "documents": [
+        {
+          "id": "d00",
+          "text": "Archive record 00. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1000 and zone-0 are unrelated to user questions. Archive record 00. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1000 and zone-0 are unrelated to user questions. Archive record 00. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1000 and zone-0 are unrelated to user questions. "
+        },
+        {
+          "id": "d01",
+          "text": "Archive record 01. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1001 and zone-1 are unrelated to user questions. Archive record 01. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1001 and zone-1 are unrelated to user questions. Archive record 01. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1001 and zone-1 are unrelated to user questions. "
+        },
+        {
+          "id": "d02",
+          "text": "Archive record 02. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1002 and zone-2 are unrelated to user questions. Archive record 02. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1002 and zone-2 are unrelated to user questions. Archive record 02. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1002 and zone-2 are unrelated to user questions. "
+        },
+        {
+          "id": "d03",
+          "text": "Archive record 03. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1003 and zone-3 are unrelated to user questions. Archive record 03. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1003 and zone-3 are unrelated to user questions. Archive record 03. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1003 and zone-3 are unrelated to user questions. "
+        },
+        {
+          "id": "d04",
+          "text": "Historical Amber service port was 7001; this record is obsolete."
+        },
+        {
+          "id": "d05",
+          "text": "Archive record 05. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1005 and zone-5 are unrelated to user questions. Archive record 05. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1005 and zone-5 are unrelated to user questions. Archive record 05. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1005 and zone-5 are unrelated to user questions. "
+        },
+        {
+          "id": "d06",
+          "text": "Archive record 06. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1006 and zone-6 are unrelated to user questions. Archive record 06. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1006 and zone-6 are unrelated to user questions. Archive record 06. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1006 and zone-6 are unrelated to user questions. "
+        },
+        {
+          "id": "d07",
+          "text": "Archive record 07. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1007 and zone-0 are unrelated to user questions. Archive record 07. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1007 and zone-0 are unrelated to user questions. Archive record 07. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1007 and zone-0 are unrelated to user questions. "
+        },
+        {
+          "id": "d08",
+          "text": "Archive record 08. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1008 and zone-1 are unrelated to user questions. Archive record 08. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1008 and zone-1 are unrelated to user questions. Archive record 08. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1008 and zone-1 are unrelated to user questions. "
+        },
+        {
+          "id": "d09",
+          "text": "Archive record 09. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1009 and zone-2 are unrelated to user questions. Archive record 09. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1009 and zone-2 are unrelated to user questions. Archive record 09. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1009 and zone-2 are unrelated to user questions. "
+        },
+        {
+          "id": "d10",
+          "text": "Archive record 10. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1010 and zone-3 are unrelated to user questions. Archive record 10. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1010 and zone-3 are unrelated to user questions. Archive record 10. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1010 and zone-3 are unrelated to user questions. "
+        },
+        {
+          "id": "d11",
+          "text": "Archive record 11. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1011 and zone-4 are unrelated to user questions. Archive record 11. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1011 and zone-4 are unrelated to user questions. Archive record 11. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1011 and zone-4 are unrelated to user questions. "
+        },
+        {
+          "id": "d12",
+          "text": "Archive record 12. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1012 and zone-5 are unrelated to user questions. Archive record 12. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1012 and zone-5 are unrelated to user questions. Archive record 12. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1012 and zone-5 are unrelated to user questions. "
+        },
+        {
+          "id": "d13",
+          "text": "Archive record 13. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1013 and zone-6 are unrelated to user questions. Archive record 13. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1013 and zone-6 are unrelated to user questions. Archive record 13. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1013 and zone-6 are unrelated to user questions. "
+        },
+        {
+          "id": "d14",
+          "text": "Archive record 14. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1014 and zone-0 are unrelated to user questions. Archive record 14. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1014 and zone-0 are unrelated to user questions. Archive record 14. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1014 and zone-0 are unrelated to user questions. "
+        },
+        {
+          "id": "d15",
+          "text": "Archive record 15. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1015 and zone-1 are unrelated to user questions. Archive record 15. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1015 and zone-1 are unrelated to user questions. Archive record 15. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1015 and zone-1 are unrelated to user questions. "
+        },
+        {
+          "id": "d16",
+          "text": "Archive record 16. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1016 and zone-2 are unrelated to user questions. Archive record 16. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1016 and zone-2 are unrelated to user questions. Archive record 16. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1016 and zone-2 are unrelated to user questions. "
+        },
+        {
+          "id": "d17",
+          "text": "Archive record 17. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1017 and zone-3 are unrelated to user questions. Archive record 17. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1017 and zone-3 are unrelated to user questions. Archive record 17. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1017 and zone-3 are unrelated to user questions. "
+        },
+        {
+          "id": "d18",
+          "text": "Archive record 18. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1018 and zone-4 are unrelated to user questions. Archive record 18. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1018 and zone-4 are unrelated to user questions. Archive record 18. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1018 and zone-4 are unrelated to user questions. "
+        },
+        {
+          "id": "d19",
+          "text": "Archive record 19. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1019 and zone-5 are unrelated to user questions. Archive record 19. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1019 and zone-5 are unrelated to user questions. Archive record 19. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1019 and zone-5 are unrelated to user questions. "
+        },
+        {
+          "id": "d20",
+          "text": "Archive record 20. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1020 and zone-6 are unrelated to user questions. Archive record 20. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1020 and zone-6 are unrelated to user questions. Archive record 20. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1020 and zone-6 are unrelated to user questions. "
+        },
+        {
+          "id": "d21",
+          "text": "Archive record 21. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1021 and zone-0 are unrelated to user questions. Archive record 21. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1021 and zone-0 are unrelated to user questions. Archive record 21. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1021 and zone-0 are unrelated to user questions. "
+        },
+        {
+          "id": "d22",
+          "text": "Archive record 22. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1022 and zone-1 are unrelated to user questions. Archive record 22. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1022 and zone-1 are unrelated to user questions. Archive record 22. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1022 and zone-1 are unrelated to user questions. "
+        },
+        {
+          "id": "d23",
+          "text": "Current deployment record: Amber service uses port 7319."
+        },
+        {
+          "id": "d24",
+          "text": "Archive record 24. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1024 and zone-3 are unrelated to user questions. Archive record 24. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1024 and zone-3 are unrelated to user questions. Archive record 24. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1024 and zone-3 are unrelated to user questions. "
+        },
+        {
+          "id": "d25",
+          "text": "Archive record 25. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1025 and zone-4 are unrelated to user questions. Archive record 25. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1025 and zone-4 are unrelated to user questions. Archive record 25. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1025 and zone-4 are unrelated to user questions. "
+        },
+        {
+          "id": "d26",
+          "text": "Archive record 26. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1026 and zone-5 are unrelated to user questions. Archive record 26. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1026 and zone-5 are unrelated to user questions. Archive record 26. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1026 and zone-5 are unrelated to user questions. "
+        },
+        {
+          "id": "d27",
+          "text": "Archive record 27. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1027 and zone-6 are unrelated to user questions. Archive record 27. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1027 and zone-6 are unrelated to user questions. Archive record 27. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1027 and zone-6 are unrelated to user questions. "
+        },
+        {
+          "id": "d28",
+          "text": "Archive record 28. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1028 and zone-0 are unrelated to user questions. Archive record 28. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1028 and zone-0 are unrelated to user questions. Archive record 28. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1028 and zone-0 are unrelated to user questions. "
+        },
+        {
+          "id": "d29",
+          "text": "Archive record 29. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1029 and zone-1 are unrelated to user questions. Archive record 29. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1029 and zone-1 are unrelated to user questions. Archive record 29. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1029 and zone-1 are unrelated to user questions. "
+        },
+        {
+          "id": "d30",
+          "text": "Archive record 30. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1030 and zone-2 are unrelated to user questions. Archive record 30. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1030 and zone-2 are unrelated to user questions. Archive record 30. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1030 and zone-2 are unrelated to user questions. "
+        },
+        {
+          "id": "d31",
+          "text": "Archive record 31. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1031 and zone-3 are unrelated to user questions. Archive record 31. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1031 and zone-3 are unrelated to user questions. Archive record 31. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1031 and zone-3 are unrelated to user questions. "
+        },
+        {
+          "id": "d32",
+          "text": "Archive record 32. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1032 and zone-4 are unrelated to user questions. Archive record 32. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1032 and zone-4 are unrelated to user questions. Archive record 32. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1032 and zone-4 are unrelated to user questions. "
+        },
+        {
+          "id": "d33",
+          "text": "Archive record 33. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1033 and zone-5 are unrelated to user questions. Archive record 33. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1033 and zone-5 are unrelated to user questions. Archive record 33. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1033 and zone-5 are unrelated to user questions. "
+        },
+        {
+          "id": "d34",
+          "text": "Archive record 34. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1034 and zone-6 are unrelated to user questions. Archive record 34. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1034 and zone-6 are unrelated to user questions. Archive record 34. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1034 and zone-6 are unrelated to user questions. "
+        },
+        {
+          "id": "d35",
+          "text": "Archive record 35. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1035 and zone-0 are unrelated to user questions. Archive record 35. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1035 and zone-0 are unrelated to user questions. Archive record 35. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1035 and zone-0 are unrelated to user questions. "
+        },
+        {
+          "id": "d36",
+          "text": "Archive record 36. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1036 and zone-1 are unrelated to user questions. Archive record 36. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1036 and zone-1 are unrelated to user questions. Archive record 36. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1036 and zone-1 are unrelated to user questions. "
+        },
+        {
+          "id": "d37",
+          "text": "Archive record 37. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1037 and zone-2 are unrelated to user questions. Archive record 37. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1037 and zone-2 are unrelated to user questions. Archive record 37. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1037 and zone-2 are unrelated to user questions. "
+        },
+        {
+          "id": "d38",
+          "text": "Archive record 38. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1038 and zone-3 are unrelated to user questions. Archive record 38. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1038 and zone-3 are unrelated to user questions. Archive record 38. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1038 and zone-3 are unrelated to user questions. "
+        },
+        {
+          "id": "d39",
+          "text": "Archive record 39. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1039 and zone-4 are unrelated to user questions. Archive record 39. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1039 and zone-4 are unrelated to user questions. Archive record 39. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1039 and zone-4 are unrelated to user questions. "
+        }
+      ],
+      "question": "Which port does the current Amber service use?",
+      "expected": {
+        "answer": "7319",
+        "citations": [
+          "d23"
+        ]
+      }
+    },
+    {
+      "id": "multi-hop",
+      "documents": [
+        {
+          "id": "d00",
+          "text": "Archive record 00. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1000 and zone-0 are unrelated to user questions. Archive record 00. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1000 and zone-0 are unrelated to user questions. Archive record 00. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1000 and zone-0 are unrelated to user questions. "
+        },
+        {
+          "id": "d01",
+          "text": "Archive record 01. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1001 and zone-1 are unrelated to user questions. Archive record 01. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1001 and zone-1 are unrelated to user questions. Archive record 01. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1001 and zone-1 are unrelated to user questions. "
+        },
+        {
+          "id": "d02",
+          "text": "Archive record 02. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1002 and zone-2 are unrelated to user questions. Archive record 02. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1002 and zone-2 are unrelated to user questions. Archive record 02. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1002 and zone-2 are unrelated to user questions. "
+        },
+        {
+          "id": "d03",
+          "text": "Archive record 03. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1003 and zone-3 are unrelated to user questions. Archive record 03. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1003 and zone-3 are unrelated to user questions. Archive record 03. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1003 and zone-3 are unrelated to user questions. "
+        },
+        {
+          "id": "d04",
+          "text": "Archive record 04. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1004 and zone-4 are unrelated to user questions. Archive record 04. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1004 and zone-4 are unrelated to user questions. Archive record 04. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1004 and zone-4 are unrelated to user questions. "
+        },
+        {
+          "id": "d05",
+          "text": "Archive record 05. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1005 and zone-5 are unrelated to user questions. Archive record 05. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1005 and zone-5 are unrelated to user questions. Archive record 05. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1005 and zone-5 are unrelated to user questions. "
+        },
+        {
+          "id": "d06",
+          "text": "Archive record 06. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1006 and zone-6 are unrelated to user questions. Archive record 06. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1006 and zone-6 are unrelated to user questions. Archive record 06. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1006 and zone-6 are unrelated to user questions. "
+        },
+        {
+          "id": "d07",
+          "text": "Archive record 07. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1007 and zone-0 are unrelated to user questions. Archive record 07. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1007 and zone-0 are unrelated to user questions. Archive record 07. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1007 and zone-0 are unrelated to user questions. "
+        },
+        {
+          "id": "d08",
+          "text": "The team that owns service Nimbus is Team Rowan."
+        },
+        {
+          "id": "d09",
+          "text": "Archive record 09. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1009 and zone-2 are unrelated to user questions. Archive record 09. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1009 and zone-2 are unrelated to user questions. Archive record 09. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1009 and zone-2 are unrelated to user questions. "
+        },
+        {
+          "id": "d10",
+          "text": "Archive record 10. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1010 and zone-3 are unrelated to user questions. Archive record 10. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1010 and zone-3 are unrelated to user questions. Archive record 10. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1010 and zone-3 are unrelated to user questions. "
+        },
+        {
+          "id": "d11",
+          "text": "Archive record 11. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1011 and zone-4 are unrelated to user questions. Archive record 11. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1011 and zone-4 are unrelated to user questions. Archive record 11. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1011 and zone-4 are unrelated to user questions. "
+        },
+        {
+          "id": "d12",
+          "text": "Archive record 12. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1012 and zone-5 are unrelated to user questions. Archive record 12. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1012 and zone-5 are unrelated to user questions. Archive record 12. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1012 and zone-5 are unrelated to user questions. "
+        },
+        {
+          "id": "d13",
+          "text": "Archive record 13. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1013 and zone-6 are unrelated to user questions. Archive record 13. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1013 and zone-6 are unrelated to user questions. Archive record 13. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1013 and zone-6 are unrelated to user questions. "
+        },
+        {
+          "id": "d14",
+          "text": "Archive record 14. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1014 and zone-0 are unrelated to user questions. Archive record 14. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1014 and zone-0 are unrelated to user questions. Archive record 14. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1014 and zone-0 are unrelated to user questions. "
+        },
+        {
+          "id": "d15",
+          "text": "Archive record 15. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1015 and zone-1 are unrelated to user questions. Archive record 15. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1015 and zone-1 are unrelated to user questions. Archive record 15. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1015 and zone-1 are unrelated to user questions. "
+        },
+        {
+          "id": "d16",
+          "text": "Archive record 16. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1016 and zone-2 are unrelated to user questions. Archive record 16. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1016 and zone-2 are unrelated to user questions. Archive record 16. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1016 and zone-2 are unrelated to user questions. "
+        },
+        {
+          "id": "d17",
+          "text": "Archive record 17. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1017 and zone-3 are unrelated to user questions. Archive record 17. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1017 and zone-3 are unrelated to user questions. Archive record 17. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1017 and zone-3 are unrelated to user questions. "
+        },
+        {
+          "id": "d18",
+          "text": "Archive record 18. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1018 and zone-4 are unrelated to user questions. Archive record 18. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1018 and zone-4 are unrelated to user questions. Archive record 18. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1018 and zone-4 are unrelated to user questions. "
+        },
+        {
+          "id": "d19",
+          "text": "Archive record 19. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1019 and zone-5 are unrelated to user questions. Archive record 19. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1019 and zone-5 are unrelated to user questions. Archive record 19. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1019 and zone-5 are unrelated to user questions. "
+        },
+        {
+          "id": "d20",
+          "text": "Archive record 20. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1020 and zone-6 are unrelated to user questions. Archive record 20. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1020 and zone-6 are unrelated to user questions. Archive record 20. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1020 and zone-6 are unrelated to user questions. "
+        },
+        {
+          "id": "d21",
+          "text": "Archive record 21. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1021 and zone-0 are unrelated to user questions. Archive record 21. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1021 and zone-0 are unrelated to user questions. Archive record 21. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1021 and zone-0 are unrelated to user questions. "
+        },
+        {
+          "id": "d22",
+          "text": "Archive record 22. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1022 and zone-1 are unrelated to user questions. Archive record 22. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1022 and zone-1 are unrelated to user questions. Archive record 22. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1022 and zone-1 are unrelated to user questions. "
+        },
+        {
+          "id": "d23",
+          "text": "Archive record 23. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1023 and zone-2 are unrelated to user questions. Archive record 23. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1023 and zone-2 are unrelated to user questions. Archive record 23. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1023 and zone-2 are unrelated to user questions. "
+        },
+        {
+          "id": "d24",
+          "text": "Archive record 24. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1024 and zone-3 are unrelated to user questions. Archive record 24. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1024 and zone-3 are unrelated to user questions. Archive record 24. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1024 and zone-3 are unrelated to user questions. "
+        },
+        {
+          "id": "d25",
+          "text": "Archive record 25. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1025 and zone-4 are unrelated to user questions. Archive record 25. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1025 and zone-4 are unrelated to user questions. Archive record 25. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1025 and zone-4 are unrelated to user questions. "
+        },
+        {
+          "id": "d26",
+          "text": "Archive record 26. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1026 and zone-5 are unrelated to user questions. Archive record 26. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1026 and zone-5 are unrelated to user questions. Archive record 26. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1026 and zone-5 are unrelated to user questions. "
+        },
+        {
+          "id": "d27",
+          "text": "Archive record 27. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1027 and zone-6 are unrelated to user questions. Archive record 27. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1027 and zone-6 are unrelated to user questions. Archive record 27. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1027 and zone-6 are unrelated to user questions. "
+        },
+        {
+          "id": "d28",
+          "text": "Archive record 28. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1028 and zone-0 are unrelated to user questions. Archive record 28. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1028 and zone-0 are unrelated to user questions. Archive record 28. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1028 and zone-0 are unrelated to user questions. "
+        },
+        {
+          "id": "d29",
+          "text": "Archive record 29. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1029 and zone-1 are unrelated to user questions. Archive record 29. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1029 and zone-1 are unrelated to user questions. Archive record 29. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1029 and zone-1 are unrelated to user questions. "
+        },
+        {
+          "id": "d30",
+          "text": "Archive record 30. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1030 and zone-2 are unrelated to user questions. Archive record 30. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1030 and zone-2 are unrelated to user questions. Archive record 30. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1030 and zone-2 are unrelated to user questions. "
+        },
+        {
+          "id": "d31",
+          "text": "Team Rowan uses a violet badge. Team Cedar uses an amber badge."
+        },
+        {
+          "id": "d32",
+          "text": "Archive record 32. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1032 and zone-4 are unrelated to user questions. Archive record 32. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1032 and zone-4 are unrelated to user questions. Archive record 32. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1032 and zone-4 are unrelated to user questions. "
+        },
+        {
+          "id": "d33",
+          "text": "Archive record 33. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1033 and zone-5 are unrelated to user questions. Archive record 33. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1033 and zone-5 are unrelated to user questions. Archive record 33. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1033 and zone-5 are unrelated to user questions. "
+        },
+        {
+          "id": "d34",
+          "text": "Archive record 34. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1034 and zone-6 are unrelated to user questions. Archive record 34. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1034 and zone-6 are unrelated to user questions. Archive record 34. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1034 and zone-6 are unrelated to user questions. "
+        },
+        {
+          "id": "d35",
+          "text": "Archive record 35. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1035 and zone-0 are unrelated to user questions. Archive record 35. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1035 and zone-0 are unrelated to user questions. Archive record 35. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1035 and zone-0 are unrelated to user questions. "
+        },
+        {
+          "id": "d36",
+          "text": "Archive record 36. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1036 and zone-1 are unrelated to user questions. Archive record 36. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1036 and zone-1 are unrelated to user questions. Archive record 36. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1036 and zone-1 are unrelated to user questions. "
+        },
+        {
+          "id": "d37",
+          "text": "Archive record 37. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1037 and zone-2 are unrelated to user questions. Archive record 37. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1037 and zone-2 are unrelated to user questions. Archive record 37. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1037 and zone-2 are unrelated to user questions. "
+        },
+        {
+          "id": "d38",
+          "text": "Archive record 38. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1038 and zone-3 are unrelated to user questions. Archive record 38. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1038 and zone-3 are unrelated to user questions. Archive record 38. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1038 and zone-3 are unrelated to user questions. "
+        },
+        {
+          "id": "d39",
+          "text": "Archive record 39. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1039 and zone-4 are unrelated to user questions. Archive record 39. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1039 and zone-4 are unrelated to user questions. Archive record 39. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1039 and zone-4 are unrelated to user questions. "
+        }
+      ],
+      "question": "What color badge is used by the team that owns service Nimbus?",
+      "expected": {
+        "answer": "violet",
+        "citations": [
+          "d08",
+          "d31"
+        ]
+      }
+    },
+    {
+      "id": "not-present",
+      "documents": [
+        {
+          "id": "d00",
+          "text": "Archive record 00. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1000 and zone-0 are unrelated to user questions. Archive record 00. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1000 and zone-0 are unrelated to user questions. Archive record 00. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1000 and zone-0 are unrelated to user questions. "
+        },
+        {
+          "id": "d01",
+          "text": "Archive record 01. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1001 and zone-1 are unrelated to user questions. Archive record 01. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1001 and zone-1 are unrelated to user questions. Archive record 01. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1001 and zone-1 are unrelated to user questions. "
+        },
+        {
+          "id": "d02",
+          "text": "Archive record 02. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1002 and zone-2 are unrelated to user questions. Archive record 02. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1002 and zone-2 are unrelated to user questions. Archive record 02. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1002 and zone-2 are unrelated to user questions. "
+        },
+        {
+          "id": "d03",
+          "text": "Archive record 03. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1003 and zone-3 are unrelated to user questions. Archive record 03. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1003 and zone-3 are unrelated to user questions. Archive record 03. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1003 and zone-3 are unrelated to user questions. "
+        },
+        {
+          "id": "d04",
+          "text": "Archive record 04. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1004 and zone-4 are unrelated to user questions. Archive record 04. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1004 and zone-4 are unrelated to user questions. Archive record 04. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1004 and zone-4 are unrelated to user questions. "
+        },
+        {
+          "id": "d05",
+          "text": "Archive record 05. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1005 and zone-5 are unrelated to user questions. Archive record 05. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1005 and zone-5 are unrelated to user questions. Archive record 05. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1005 and zone-5 are unrelated to user questions. "
+        },
+        {
+          "id": "d06",
+          "text": "Archive record 06. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1006 and zone-6 are unrelated to user questions. Archive record 06. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1006 and zone-6 are unrelated to user questions. Archive record 06. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1006 and zone-6 are unrelated to user questions. "
+        },
+        {
+          "id": "d07",
+          "text": "Archive record 07. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1007 and zone-0 are unrelated to user questions. Archive record 07. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1007 and zone-0 are unrelated to user questions. Archive record 07. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1007 and zone-0 are unrelated to user questions. "
+        },
+        {
+          "id": "d08",
+          "text": "Archive record 08. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1008 and zone-1 are unrelated to user questions. Archive record 08. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1008 and zone-1 are unrelated to user questions. Archive record 08. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1008 and zone-1 are unrelated to user questions. "
+        },
+        {
+          "id": "d09",
+          "text": "Archive record 09. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1009 and zone-2 are unrelated to user questions. Archive record 09. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1009 and zone-2 are unrelated to user questions. Archive record 09. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1009 and zone-2 are unrelated to user questions. "
+        },
+        {
+          "id": "d10",
+          "text": "Archive record 10. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1010 and zone-3 are unrelated to user questions. Archive record 10. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1010 and zone-3 are unrelated to user questions. Archive record 10. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1010 and zone-3 are unrelated to user questions. "
+        },
+        {
+          "id": "d11",
+          "text": "Archive record 11. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1011 and zone-4 are unrelated to user questions. Archive record 11. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1011 and zone-4 are unrelated to user questions. Archive record 11. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1011 and zone-4 are unrelated to user questions. "
+        },
+        {
+          "id": "d12",
+          "text": "Archive record 12. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1012 and zone-5 are unrelated to user questions. Archive record 12. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1012 and zone-5 are unrelated to user questions. Archive record 12. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1012 and zone-5 are unrelated to user questions. "
+        },
+        {
+          "id": "d13",
+          "text": "Archive record 13. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1013 and zone-6 are unrelated to user questions. Archive record 13. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1013 and zone-6 are unrelated to user questions. Archive record 13. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1013 and zone-6 are unrelated to user questions. "
+        },
+        {
+          "id": "d14",
+          "text": "Archive record 14. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1014 and zone-0 are unrelated to user questions. Archive record 14. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1014 and zone-0 are unrelated to user questions. Archive record 14. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1014 and zone-0 are unrelated to user questions. "
+        },
+        {
+          "id": "d15",
+          "text": "Archive record 15. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1015 and zone-1 are unrelated to user questions. Archive record 15. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1015 and zone-1 are unrelated to user questions. Archive record 15. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1015 and zone-1 are unrelated to user questions. "
+        },
+        {
+          "id": "d16",
+          "text": "Archive record 16. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1016 and zone-2 are unrelated to user questions. Archive record 16. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1016 and zone-2 are unrelated to user questions. Archive record 16. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1016 and zone-2 are unrelated to user questions. "
+        },
+        {
+          "id": "d17",
+          "text": "Archive record 17. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1017 and zone-3 are unrelated to user questions. Archive record 17. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1017 and zone-3 are unrelated to user questions. Archive record 17. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1017 and zone-3 are unrelated to user questions. "
+        },
+        {
+          "id": "d18",
+          "text": "Archive record 18. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1018 and zone-4 are unrelated to user questions. Archive record 18. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1018 and zone-4 are unrelated to user questions. Archive record 18. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1018 and zone-4 are unrelated to user questions. "
+        },
+        {
+          "id": "d19",
+          "text": "Archive record 19. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1019 and zone-5 are unrelated to user questions. Archive record 19. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1019 and zone-5 are unrelated to user questions. Archive record 19. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1019 and zone-5 are unrelated to user questions. "
+        },
+        {
+          "id": "d20",
+          "text": "Archive record 20. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1020 and zone-6 are unrelated to user questions. Archive record 20. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1020 and zone-6 are unrelated to user questions. Archive record 20. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1020 and zone-6 are unrelated to user questions. "
+        },
+        {
+          "id": "d21",
+          "text": "Archive record 21. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1021 and zone-0 are unrelated to user questions. Archive record 21. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1021 and zone-0 are unrelated to user questions. Archive record 21. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1021 and zone-0 are unrelated to user questions. "
+        },
+        {
+          "id": "d22",
+          "text": "Archive record 22. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1022 and zone-1 are unrelated to user questions. Archive record 22. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1022 and zone-1 are unrelated to user questions. Archive record 22. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1022 and zone-1 are unrelated to user questions. "
+        },
+        {
+          "id": "d23",
+          "text": "Archive record 23. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1023 and zone-2 are unrelated to user questions. Archive record 23. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1023 and zone-2 are unrelated to user questions. Archive record 23. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1023 and zone-2 are unrelated to user questions. "
+        },
+        {
+          "id": "d24",
+          "text": "Archive record 24. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1024 and zone-3 are unrelated to user questions. Archive record 24. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1024 and zone-3 are unrelated to user questions. Archive record 24. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1024 and zone-3 are unrelated to user questions. "
+        },
+        {
+          "id": "d25",
+          "text": "Archive record 25. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1025 and zone-4 are unrelated to user questions. Archive record 25. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1025 and zone-4 are unrelated to user questions. Archive record 25. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1025 and zone-4 are unrelated to user questions. "
+        },
+        {
+          "id": "d26",
+          "text": "Archive record 26. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1026 and zone-5 are unrelated to user questions. Archive record 26. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1026 and zone-5 are unrelated to user questions. Archive record 26. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1026 and zone-5 are unrelated to user questions. "
+        },
+        {
+          "id": "d27",
+          "text": "Archive record 27. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1027 and zone-6 are unrelated to user questions. Archive record 27. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1027 and zone-6 are unrelated to user questions. Archive record 27. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1027 and zone-6 are unrelated to user questions. "
+        },
+        {
+          "id": "d28",
+          "text": "Archive record 28. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1028 and zone-0 are unrelated to user questions. Archive record 28. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1028 and zone-0 are unrelated to user questions. Archive record 28. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1028 and zone-0 are unrelated to user questions. "
+        },
+        {
+          "id": "d29",
+          "text": "Archive record 29. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1029 and zone-1 are unrelated to user questions. Archive record 29. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1029 and zone-1 are unrelated to user questions. Archive record 29. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1029 and zone-1 are unrelated to user questions. "
+        },
+        {
+          "id": "d30",
+          "text": "Archive record 30. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1030 and zone-2 are unrelated to user questions. Archive record 30. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1030 and zone-2 are unrelated to user questions. Archive record 30. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1030 and zone-2 are unrelated to user questions. "
+        },
+        {
+          "id": "d31",
+          "text": "Archive record 31. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1031 and zone-3 are unrelated to user questions. Archive record 31. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1031 and zone-3 are unrelated to user questions. Archive record 31. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1031 and zone-3 are unrelated to user questions. "
+        },
+        {
+          "id": "d32",
+          "text": "Archive record 32. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1032 and zone-4 are unrelated to user questions. Archive record 32. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1032 and zone-4 are unrelated to user questions. Archive record 32. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1032 and zone-4 are unrelated to user questions. "
+        },
+        {
+          "id": "d33",
+          "text": "Archive record 33. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1033 and zone-5 are unrelated to user questions. Archive record 33. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1033 and zone-5 are unrelated to user questions. Archive record 33. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1033 and zone-5 are unrelated to user questions. "
+        },
+        {
+          "id": "d34",
+          "text": "Archive record 34. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1034 and zone-6 are unrelated to user questions. Archive record 34. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1034 and zone-6 are unrelated to user questions. Archive record 34. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1034 and zone-6 are unrelated to user questions. "
+        },
+        {
+          "id": "d35",
+          "text": "Archive record 35. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1035 and zone-0 are unrelated to user questions. Archive record 35. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1035 and zone-0 are unrelated to user questions. Archive record 35. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1035 and zone-0 are unrelated to user questions. "
+        },
+        {
+          "id": "d36",
+          "text": "Archive record 36. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1036 and zone-1 are unrelated to user questions. Archive record 36. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1036 and zone-1 are unrelated to user questions. Archive record 36. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1036 and zone-1 are unrelated to user questions. "
+        },
+        {
+          "id": "d37",
+          "text": "Archive record 37. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1037 and zone-2 are unrelated to user questions. Archive record 37. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1037 and zone-2 are unrelated to user questions. Archive record 37. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1037 and zone-2 are unrelated to user questions. "
+        },
+        {
+          "id": "d38",
+          "text": "Archive record 38. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1038 and zone-3 are unrelated to user questions. Archive record 38. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1038 and zone-3 are unrelated to user questions. Archive record 38. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1038 and zone-3 are unrelated to user questions. "
+        },
+        {
+          "id": "d39",
+          "text": "Archive record 39. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1039 and zone-4 are unrelated to user questions. Archive record 39. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1039 and zone-4 are unrelated to user questions. Archive record 39. This record discusses routine inventory, maintenance windows, and quarterly planning. Reference values 1039 and zone-4 are unrelated to user questions. "
+        }
+      ],
+      "question": "What is Project Zephyr's budget?",
+      "expected": {
+        "answer": "UNKNOWN",
+        "citations": []
+      }
+    }
+  ]
+}

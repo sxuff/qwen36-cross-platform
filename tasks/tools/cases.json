@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "tools": {
+    "weather": {"type":"object","required":["city","unit"],"additionalProperties":false,"properties":{"city":{"type":"string"},"unit":{"type":"string","enum":["C","F"]}}},
+    "add_event": {"type":"object","required":["title","day","attendees"],"additionalProperties":false,"properties":{"title":{"type":"string"},"day":{"type":"string","pattern":"^2026-07-[0-9]{2}$"},"attendees":{"type":"array","items":{"type":"string"}}}},
+    "lookup_order": {"type":"object","required":["order_id"],"additionalProperties":false,"properties":{"order_id":{"type":"integer","minimum":1}}}
+  },
+  "cases": [
+    {"id":"single","messages":[{"role":"user","content":"What is the weather in Oslo in C? Use the weather tool."}],"expected":[{"name":"weather","arguments":{"city":"Oslo","unit":"C"}}]},
+    {"id":"parallel","messages":[{"role":"user","content":"Schedule Demo on 2026-07-19 with Ana and Bo, and check order 42. Use tools."}],"expected":[{"name":"add_event","arguments":{"title":"Demo","day":"2026-07-19","attendees":["Ana","Bo"]}},{"name":"lookup_order","arguments":{"order_id":42}}]},
+    {"id":"multi-turn","messages":[{"role":"user","content":"Check order 17."},{"role":"assistant","tool_calls":[{"id":"call_prev","type":"function","function":{"name":"lookup_order","arguments":"{\"order_id\":17}"}}]},{"role":"tool","tool_call_id":"call_prev","content":"{\"status\":\"shipped\"}"},{"role":"user","content":"Now check order 18. Respond only with the new OpenAI-style tool_calls JSON."}],"expected":[{"name":"lookup_order","arguments":{"order_id":18}}]}
+  ]
+}
