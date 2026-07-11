@@ -8,13 +8,14 @@ def load(suite):
  p=ROOT/f"tasks/{suite}/cases.json"; return json.loads(p.read_text())["cases"]
 def unwrap(text):
  m=re.fullmatch(r"\s*```(?:json|python)?\s*(.*?)\s*```\s*",text,re.S); return m.group(1) if m else text.strip()
-def rows(path,cases):
- by_prompt={c.get("prompt",prompt(c)):c["id"] for c in cases}
+def rows(path,cases,tools=None):
+ by_prompt={c.get("prompt",prompt(c,tools)):c["id"] for c in cases}
  for line in Path(path).read_text().splitlines():
   r=json.loads(line); cid=r.get("case_id") or by_prompt.get(r.get("prompt_text")); yield cid,r.get("output_text","")
-def prompt(c):
- if "messages" in c: return json.dumps(c["messages"],sort_keys=True,separators=(",",":"))
- if "documents" in c: return "DOCUMENTS\n"+"\n".join(f'[{d["id"]}] {d["text"]}' for d in c["documents"])+"\nQUESTION\n"+c["question"]+'\nReturn JSON only: {"answer":"...","citations":["document-id"]}.'
+def prompt(c,tools=None):
+ if "messages" in c:
+  return "TOOLS\n"+json.dumps(tools,sort_keys=True,separators=(",",":"))+"\nMESSAGES\n"+json.dumps(c["messages"],sort_keys=True,separators=(",",":"))+"\nReturn JSON only with the exact OpenAI-style tool_calls envelope. Function arguments must be a JSON string."
+ if "documents" in c: return "DOCUMENTS\n"+"\n".join(f'[{d["id"]}] {d["text"]}' for d in c["documents"])+"\nQUESTION\n"+c["question"]+'\nReturn JSON only with exactly this shape: {"answer":"...","citations":["document-id"]}. If the answer is not present, return exactly {"answer":"UNKNOWN","citations":[]}.'
  return c["prompt"]
 def schema(v,s,path="arguments"):
  if s.get("type")=="object":
@@ -57,10 +58,10 @@ def main():
  data=json.loads((ROOT/f"tasks/{a.suite}/cases.json").read_text()); cases=data["cases"]
  if a.emit_prompts:
   for c in cases:
-   print(json.dumps({"case_id":c["id"],"prompt":prompt(c)}))
+   print(json.dumps({"case_id":c["id"],"prompt":prompt(c,data.get("tools"))}))
   return
  lookup={c["id"]:c for c in cases}; reports=[]
- for cid,text in rows(a.results,cases):
+ for cid,text in rows(a.results,cases,data.get("tools")):
   if cid not in lookup: reports.append({"case_id":cid,"passed":False,"detail":"unknown case"}); continue
   ok,detail=score(a.suite,lookup[cid],text,data.get("tools")); reports.append({"case_id":cid,"passed":ok,"detail":detail})
  print(json.dumps({"suite":a.suite,"passed":sum(x["passed"] for x in reports),"total":len(reports),"cases":reports},indent=2)); sys.exit(0 if reports and all(x["passed"] for x in reports) else 1)

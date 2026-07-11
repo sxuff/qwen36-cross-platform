@@ -27,7 +27,7 @@ def test_tool_schema_and_openai_envelope():
 def test_all_retrieval_prompts_are_roughly_4k_context():
  for c in fixture("retrieval")["cases"]:
   size=len(stage2.prompt(c))
-  assert 14000 <= size <= 30000
+  assert 12000 <= size <= 30000
 
 def test_coding_hidden_assertions_execute():
  c=fixture("coding")["cases"][0]

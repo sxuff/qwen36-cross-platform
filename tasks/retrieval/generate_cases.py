@@ -16,7 +16,7 @@ def documents(kind):
     for i in range(40):
         ident=f"d{i:02d}"
         body=(f"Archive record {i:02d}. This record discusses routine inventory, maintenance windows, "
-              f"and quarterly planning. Reference values {1000+i} and zone-{i%7} are unrelated to user questions. ")*3
+              f"and quarterly planning. Reference values {1000+i} and zone-{i%7} are unrelated to user questions. ")*2
         docs.append({"id":ident,"text":body})
     if kind=="exact": docs[17]["text"]="Project Kestrel's launch code is LIME-482. This supersedes all earlier codes."
     elif kind=="distractor":
