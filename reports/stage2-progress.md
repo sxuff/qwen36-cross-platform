@@ -135,3 +135,18 @@ An earlier Mac trial used one warm-up repetition. Its first measured request reu
 | M2 Max MLX 4-bit | 12/12 | 118.07 s | 74.39-230.28 s | 38.69 tok/s | 118.78 s |
 
 The GX10 first cold request took 58.53 s, then stabilized near 7.3-8.0 s without prefix caching. This is reported as cold-start variability, not discarded. The Mac completed every request correctly but showed major run-order/thermal variability: per-request TTFT ranged from 74.39 to 230.28 s. The current evidence supports a large 32K prefill advantage for GX10, but the Mac needs a cooled/rebooted five-seed confirmation before a final ratio is published.
+
+## 128K GX10 retrieval screen
+
+The Stage 3 fixture uses 123,416 to 129,866 actual input tokens. GX10 ran the official NVIDIA NVFP4 checkpoint through patched vLLM, Marlin weight-only fallback, native Qwen MTP, eager execution, one sequence, and disabled prefix caching.
+
+Three seeds completed all four cases:
+
+- Retrieval accuracy: 12/12.
+- Median TTFT: 45.70 s (43.36-92.48 s).
+- Median decode: 40.56 tok/s (33.54-46.13 tok/s).
+- Median E2E: 46.42 s (44.04-93.11 s).
+
+The first fully cold 126,650-token request took 92.48 s. The remaining requests stabilized near 43-49 s. Exact, distractor, multi-hop, and not-present answers and citations remained correct.
+
+A matched Mac 128K run has not started. The Mac cannot be rebooted non-interactively because `sudo` requires a password, and live background load was high (load average 8.04 with VS Code/Pylance above 170% CPU plus WindowServer and CapCut). Running a multi-hour 128K comparison under that state would not be a defensible controlled measurement. This is an environment blocker, not an unsupported/OOM classification.
