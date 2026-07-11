@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "name": "stage2-m2max-mlx8-coding-4k-seed33",
+  "model": "Qwen/Qwen3.6-35B-A3B",
+  "served_model": "/Users/benchmark/Models/Qwen3.6-35B-A3B-MLX-8bit",
+  "model_revision": "995ad96eacd98c81ed38be0c5b274b04031597b0",
+  "platform_id": "apple-m2-max-64gb",
+  "quantization": "MLX affine 8-bit, group size 64",
+  "runtime": "mlx-lm",
+  "runtime_revision": "a9d4e2b57679ea2d892c646c019230152af30901",
+  "mtp_enabled": false,
+  "context_tokens": 4096,
+  "full_launch_command": ".venv/bin/python -m mlx_lm server --model ~/Models/Qwen3.6-35B-A3B-MLX-8bit --host 0.0.0.0 --port 8080 --temp 0 --top-p 1 --max-tokens 256 --chat-template-args '{\"enable_thinking\":false}' --decode-concurrency 4 --prompt-concurrency 4 --log-level INFO",
+  "kv_cache_enabled": true,
+  "endpoint": {
+    "base_url": "http://m2max.tailnet.invalid:8080/v1",
+    "api_key_env": "OPENAI_API_KEY",
+    "timeout_seconds": 300
+  },
+  "generation": {
+    "max_tokens": 1536,
+    "temperature": 0,
+    "top_p": 1,
+    "seed": 33,
+    "extra_body": {}
+  },
+  "workload": {
+    "prompts": [
+      "Return one Python code block implementing only an LRUCache class. Requirements: generic type hints; positive integer capacity validation; O(1) get and put; get returns None when absent; access refreshes recency; insertion evicts the least recently used key; updating refreshes recency; delete returns bool; support `key in cache` and len(cache). Do not include tests or explanation."
+    ],
+    "concurrency": 1,
+    "repetitions": 1,
+    "warmup_repetitions": 1,
+    "cache_state": "cold_prompt"
+  },
+  "tags": {
+    "suite": "stage2-coding",
+    "device": "m2-max",
+    "artifact_revision": "e06a74e6236a60c8367e1a3214e83d8b61b637b0",
+    "thinking": "disabled",
+    "stage": "2",
+    "seed": "33",
+    "context_label": "4k",
+    "quality_task": "coding-v1"
+  }
+}

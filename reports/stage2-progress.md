@@ -99,3 +99,26 @@ MTP produced a large speed gain while preserving executable coding and retrieval
 - Median coding decode was 67.15 tok/s, but this speed is not Pareto-relevant because executable quality failed.
 
 MLX 3-bit is therefore dominated by MLX 4-bit in the current Stage 2 screen: slower observed coding decode and materially worse executable/tool/retrieval correctness.
+
+### M2 Max MLX 6-bit
+
+- Atomic coding: 3/3, median 51.00 tok/s, median 18.07 s E2E.
+- Tool validity: 6/9. Every multi-turn response omitted the top-level wrapper.
+- Retrieval: 12/12.
+
+### M2 Max MLX 8-bit
+
+- Atomic coding: 3/3, median 36.82 tok/s, median 19.04 s E2E.
+- Tool validity: 6/9. Every multi-turn response omitted the top-level wrapper.
+- Retrieval: 9/12. Every distractor answer was correct (`7319`), but citations were formatted as `"[d23]"` rather than `"d23"`.
+
+### Mac 4K Pareto decision
+
+| Quantization | Coding | Coding decode | Tools | Retrieval |
+|---|---:|---:|---:|---:|
+| MLX 3-bit | 0/3 | 67.15 tok/s | 3/9 | 9/12 |
+| MLX 4-bit | 3/3 | 76.01 tok/s | 6/9 | 12/12 |
+| MLX 6-bit | 3/3 | 51.00 tok/s | 6/9 | 12/12 |
+| MLX 8-bit | 3/3 | 36.82 tok/s | 6/9 | 9/12 |
+
+MLX 4-bit dominates 3, 6, and 8-bit in this 4K screen: it is faster, smaller than 6/8-bit, and has equal or better measured correctness. MLX 4-bit advances to 32K. MLX 3/6/8-bit remain as controls and should not receive the full expensive matrix unless long-context memory behavior changes the Pareto frontier.

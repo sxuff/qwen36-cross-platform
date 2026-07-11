@@ -10,8 +10,12 @@ assert spec.loader is not None
 spec.loader.exec_module(validator)
 
 TARGETS = {
+    "gx10-nvfp4-mtp-off": ROOT / "configs/gx10-mtp-control.yaml",
     "gx10-nvfp4-mtp-on": ROOT / "configs/gx10-mtp-smoke.yaml",
     "m2max-mlx3": ROOT / "configs/m2max-mlx3-smoke.json",
+    "m2max-mlx4": ROOT / "configs/m2max-mlx4-prime-smoke.json",
+    "m2max-mlx6": ROOT / "configs/m2max-mlx6-smoke.json",
+    "m2max-mlx8": ROOT / "configs/m2max-mlx8-smoke.json",
 }
 
 
