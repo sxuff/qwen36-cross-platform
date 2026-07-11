@@ -1,6 +1,20 @@
+---
+license: apache-2.0
+task_categories:
+  - text-generation
+language:
+  - en
+tags:
+  - benchmarking
+  - qwen
+  - mlx
+  - vllm
+  - llama-cpp
+---
+
 # Qwen3.6 cross-platform benchmark harness
 
-Stage-1, local-only infrastructure for reproducibly comparing **Qwen3.6-35B-A3B** deployments on an ASUS GX10 and Apple M2 Max. This repository contains **no benchmark claims or invented results**.
+Reproducible infrastructure and retained results for comparing **Qwen3.6-35B-A3B** deployments on an ASUS GX10 and Apple M2 Max. Model weights are not included. Runtime patches, failed configurations, raw responses, resolved configs, and generated reports are retained for auditability.
 
 ## Guarantees
 

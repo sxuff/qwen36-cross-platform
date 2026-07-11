@@ -122,3 +122,16 @@ MLX 3-bit is therefore dominated by MLX 4-bit in the current Stage 2 screen: slo
 | MLX 8-bit | 3/3 | 36.82 tok/s | 6/9 | 9/12 |
 
 MLX 4-bit dominates 3, 6, and 8-bit in this 4K screen: it is faster, smaller than 6/8-bit, and has equal or better measured correctness. MLX 4-bit advances to 32K. MLX 3/6/8-bit remain as controls and should not receive the full expensive matrix unless long-context memory behavior changes the Pareto frontier.
+
+## 32K retrieval checkpoint
+
+The 32K fixture uses 30,392 to 31,946 actual tokenizer-reported input tokens per request. It covers exact, current-vs-obsolete distractor, multi-hop, and not-present retrieval. Three seeds were run with no harness warm-up. GX10 vLLM reported `enable_prefix_caching=False`. The final Mac server used `--prompt-cache-size 0`.
+
+An earlier Mac trial used one warm-up repetition. Its first measured request reused the warm prompt and showed an invalid 0.35 s TTFT. That raw run is retained but excluded from the cold-prompt summary.
+
+| Candidate | Accuracy | Median TTFT | TTFT min-max | Median decode | Median E2E |
+|---|---:|---:|---:|---:|---:|
+| GX10 NVFP4 Marlin fallback + vLLM MTP | 12/12 | 7.51 s | 7.26-58.53 s | 77.61 tok/s | 7.83 s |
+| M2 Max MLX 4-bit | 12/12 | 118.07 s | 74.39-230.28 s | 38.69 tok/s | 118.78 s |
+
+The GX10 first cold request took 58.53 s, then stabilized near 7.3-8.0 s without prefix caching. This is reported as cold-start variability, not discarded. The Mac completed every request correctly but showed major run-order/thermal variability: per-request TTFT ranged from 74.39 to 230.28 s. The current evidence supports a large 32K prefill advantage for GX10, but the Mac needs a cooled/rebooted five-seed confirmation before a final ratio is published.
