@@ -173,3 +173,18 @@ Three seeds completed all four cases:
 - Median E2E: 128.61 s (124.23-176.13 s).
 
 The first fully cold request again carried extra initialization cost. Exact, distractor, multi-hop, and not-present outputs and citations remained correct near the model's advertised 256K context boundary.
+
+### M2 Max MLX 4-bit at 256K
+
+Three configured seeds produced nine completed requests and three retained transport-error rows. Actual completed inputs were 239,696 to 252,266 tokens. The server used `--prompt-cache-size 0`; the harness used no warm-up and an 1,800-second request timeout.
+
+- Completed inference requests: 9/12.
+- Semantic answer accuracy among completed requests: 8/9.
+- Strict answer-plus-citation accuracy among completed requests: 7/9.
+- Median TTFT: 1,541.20 s (1,384.08-1,661.42 s).
+- Median decode: 18.95 tok/s (16.13-21.13 tok/s).
+- Median E2E: 1,542.13 s (1,385.31-1,661.96 s).
+
+Seed 11 failed the multi-hop answer by stopping after hop one (`Rowan`, `d08`). Seed 22 reached the correct answer (`violet`) but cited only `d31`, omitting the ownership hop `d08`. Seed 33 completed the exact case, then the remaining three requests were retained as `RemoteProtocolError: Server disconnected without sending a response`. The MLX server remained listening and memory/thermal checks were healthy afterward, so these rows are classified as transport/runtime failures, not OOM. They were not replaced or excluded from run-completion accounting.
+
+The controlled conclusion is therefore narrower than “Mac passes 256K”: MLX 4-bit can complete individual 239K-252K requests within 64 GB, but this three-seed screen had 75% request completion, 7/9 strict correctness among completed requests, and roughly 23-28 minute TTFT per successful request.
