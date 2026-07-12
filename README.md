@@ -9,6 +9,8 @@ A reproducible comparison of the same Qwen3.6-35B-A3B lineage on an ASUS Ascent 
 
 > This is a comparison of practical deployment paths from the same base lineage, not a pure chip or quantization comparison. The GX10 path used the official NVIDIA NVFP4 checkpoint through patched vLLM and a Marlin weight-only fallback. The Mac path used MLX affine 4-bit.
 
+> **Upstream status:** the measured GX10 rows accurately retain the patched-runtime label. A post-publication control on the same vLLM main commit, with upstream `routed_experts.py` restored unchanged, also loaded the checkpoint and generated correctly. The mapping patch is therefore historical evidence for the older pinned-nightly failure, not a requirement for current vLLM main. See the [compatibility matrix](reports/compatibility-matrix.md) and [upstream confirmation](https://github.com/vllm-project/vllm/issues/44081#issuecomment-4951841724).
+
 ## Headline results
 
 1. **128K cold-prompt TTFT was 12.10x lower on GX10.** Median TTFT was 45.70 s on GX10 versus 552.79 s on M2 Max. GX10 scored 12/12 strict retrieval; Mac scored 9/12 strict and 12/12 semantic retrieval.

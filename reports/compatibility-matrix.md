@@ -5,6 +5,7 @@ Generated from reproduced local runs and retained failure artifacts on 2026-07-1
 | System | Checkpoint / quantization | Runtime | MTP | Status | Evidence / limitation |
 |---|---|---|---:|---|---|
 | GX10 | NVIDIA official NVFP4 `491c2f1e...` | Original pinned vLLM | Off | Blocked by upstream bug | Reproduced twice: `KeyError: layers.0.mlp.experts.w2_input_scale`; see `reproductions/gx10-vllm-nvfp4-scale-mapping/` |
+| GX10 | NVIDIA official NVFP4 `491c2f1e...` | Upstream vLLM main `1bd8f80a...` | Off | Verified with limitation | Post-publication control loaded and returned exact requested text with upstream `routed_experts.py` unchanged; Marlin NVFP4 MoE backend; [upstream confirmation](https://github.com/vllm-project/vllm/issues/44081#issuecomment-4951841724) |
 | GX10 | NVIDIA official NVFP4 `491c2f1e...` | Patched vLLM `0.24.0.dev0` | Off | Verified with limitation | `run-802c376b597b2b723d0c`; Marlin weight-only FP4 fallback, not native GB10 FP4 arithmetic |
 | GX10 | NVIDIA official NVFP4 `491c2f1e...` | Patched vLLM `0.24.0.dev0` | On | Verified with limitation | `run-8dadd4541f21fc6c4779`; native Qwen MTP active, but base FP4 path remains Marlin fallback |
 | GX10 | Bartowski Q4_K_M imatrix `5c2410d...` | llama.cpp b9222 CUDA SM121 | Off | Verified with workaround | `run-7f4c2a32b88b3334128c`; requires one slot and prompt/idle cache disabled |

@@ -4,6 +4,8 @@
 
 Reproduced twice with the same failure. No inference request was reached.
 
+This status applies to the retained older nightly image. On 2026-07-12, a separate control using vLLM main `1bd8f80a643efb5f977469692e458fd9a4fd3b4f` with upstream `routed_experts.py` unchanged loaded the same checkpoint revision and returned the exact requested text `upstream-current-main-ok`. The runtime selected the Marlin NVFP4 MoE backend. The retained mapping patch documents the older failure but is not required on current main. Upstream confirmation: https://github.com/vllm-project/vllm/issues/44081#issuecomment-4951841724
+
 ## Hardware
 
 - ASUS Ascent GX10
@@ -65,9 +67,9 @@ Relevant links:
 
 ## Classification
 
-Current classification: **blocked by upstream/runtime weight-mapping bug**.
+Pinned-nightly classification: **blocked by upstream/runtime weight-mapping bug**.
 
-This classification is specific to the pinned image and artifact revisions above. A later image or source commit must be tested separately.
+This classification is specific to the pinned image and artifact revisions above. Current main passed the separate control documented in the status section.
 
 ## Retained evidence
 

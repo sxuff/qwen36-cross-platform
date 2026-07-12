@@ -14,7 +14,7 @@ Evidence label: **tested**. All numbers below come from retained append-only JSO
 3. **M2 Max could execute near-256K MLX 4-bit requests within 64 GB, but not reliably enough to call the path a clean pass.** It completed 9/12 requests. Completed outputs scored 8/9 semantic answers and 7/9 strict answer-plus-citation checks. Three seed-33 requests ended with `RemoteProtocolError` while the server remained alive.
 4. **On the Mac, MLX 4-bit dominated the tested 3/6/8-bit variants at 4K.** It was the fastest MLX quantization and had equal or better executable, tool, and retrieval correctness.
 5. **Native Qwen MTP was backend-dependent.** Q4_K_M atomic coding improved 26.87% in median decode on GX10 CUDA and regressed 19.35% on M2 Max Metal. The official NVFP4 vLLM path showed a much larger coding speed increase while retaining executable coding and retrieval correctness, but tool-envelope validity worsened.
-6. **The requested “NVFP4 on GB10” label needs a qualification.** The official NVIDIA checkpoint loaded only after a runtime mapping patch, and vLLM reported a Marlin weight-only fallback. These results do not prove native GB10 FP4 arithmetic.
+6. **The requested “NVFP4 on GB10” label needs a qualification.** The measured rows used a runtime mapping patch and vLLM reported a Marlin weight-only fallback. A later control on the same vLLM main commit loaded and generated with upstream `routed_experts.py` unchanged, so the patch is not required on current main. The benchmark still does not prove native GB10 FP4 arithmetic.
 
 ## Figures
 
