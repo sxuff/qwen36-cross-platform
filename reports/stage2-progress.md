@@ -149,7 +149,17 @@ Three seeds completed all four cases:
 
 The first fully cold 126,650-token request took 92.48 s. The remaining requests stabilized near 43-49 s. Exact, distractor, multi-hop, and not-present answers and citations remained correct.
 
-A matched Mac 128K run has not started. The Mac cannot be rebooted non-interactively because `sudo` requires a password, and live background load was high (load average 8.04 with VS Code/Pylance above 170% CPU plus WindowServer and CapCut). Running a multi-hour 128K comparison under that state would not be a defensible controlled measurement. This is an environment blocker, not an unsupported/OOM classification.
+The Mac was rebooted, allowed to settle, and then rerun with MLX 4-bit, `--prompt-cache-size 0`, no harness warm-up, and an 1,800-second request timeout. Earlier 300- and 900-second attempts timed out and are retained as failed-run evidence. The final three-seed 128K set completed 12 requests:
+
+- Strict retrieval/citation score: 9/12.
+- Semantic answer accuracy: 12/12.
+- All three strict failures were the same citation-format defect on the distractor case: `["[d23]"]` instead of `["d23"]`.
+- Actual prompt tokens: 123,416-129,866.
+- Median TTFT: 552.79 s (498.45-600.93 s).
+- Median decode: 28.66 tok/s (24.39-29.53 tok/s).
+- Median E2E: 553.76 s (499.49-601.56 s).
+
+This replaces the earlier environment blocker with a controlled post-reboot result. The Mac 256K matrix was prepared but did not run overnight; no 256K Mac success, OOM, or unsupported classification is claimed.
 
 ## 256K GX10 retrieval screen
 
