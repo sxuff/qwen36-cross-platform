@@ -3,6 +3,7 @@
 [![CI](https://github.com/sxuff/qwen36-cross-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/sxuff/qwen36-cross-platform/actions/workflows/ci.yml)
 [![Dataset](https://img.shields.io/badge/dataset-Hugging%20Face-yellow)](https://huggingface.co/datasets/tekosML/qwen36-cross-platform-benchmark)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
+[![Follow on X](https://img.shields.io/badge/Follow-%40filicroval-000000?logo=x&logoColor=white)](https://x.com/filicroval)
 
 A reproducible comparison of the same Qwen3.6-35B-A3B lineage on an ASUS Ascent GX10 and a 64 GB Apple M2 Max. The benchmark covers runtime compatibility, platform-native quantizations, MTP correctness, executable coding, tool calls, deterministic retrieval, and context scaling through 256K.
 
