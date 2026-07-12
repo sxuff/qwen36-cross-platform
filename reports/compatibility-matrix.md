@@ -22,7 +22,7 @@ Generated from reproduced local runs and retained failure artifacts on 2026-07-1
 | M2 Max | Bartowski Q4_K_M imatrix `5c2410d...` | llama.cpp b9222 Metal | On | Verified with workaround | `run-9901019bb8768f686c7b`; native `draft-mtp`, identical deterministic output |
 | M2 Max | Bartowski Q6_K imatrix `5c2410d...` | llama.cpp b9222 Metal | Off | Verified with workaround | `run-7dd5308c39773107c228` |
 | Both | llama.cpp b9222 default multi-slot/cache behavior | llama.cpp b9222 | Either | Starts but incorrect | Cross-platform fatal `common_context_seq_rm` abort during repeated requests; reproduced on both systems |
-| Both | Puzzle suite | All | Either | Located, execution pending | Exact existing prompts/checks still need integration and cross-configuration execution |
+| Both | Preserved Puzzle suite | Primary Pareto configurations | GX10 on / Mac off | Verified | Five seeds × six cases per system. Both scored 25/30; the same reasoning case hit the preserved 256-token cap in all seeds. See `reports/puzzle-results.md`. |
 
 ## Status vocabulary
 

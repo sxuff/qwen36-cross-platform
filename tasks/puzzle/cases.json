@@ -1,0 +1,13 @@
+{
+  "suite": "preserved-puzzle-quality-v1",
+  "source": "/home/ubuntu/work/puzzle_quality_eval.py build_cases()",
+  "sampling": {"temperature": 1.0, "top_p": 0.95, "max_tokens": 256, "seeds": [0,1,2,3,4]},
+  "cases": [
+    {"id":"factual","prompt":"What is the capital of France? End your response exactly with FINAL: Paris.","validator":"final","expected":"Paris"},
+    {"id":"fibonacci","prompt":"Write a Python function fibonacci(n) returning the first n Fibonacci numbers starting with 0. Return only executable Python code.","validator":"fibonacci"},
+    {"id":"reasoning","prompt":"Three machines make three parts in three minutes at identical constant rates. How many minutes do 100 machines need to make 2,000 parts? End your response exactly with FINAL: 60.","validator":"final","expected":"60"},
+    {"id":"json","prompt":"Return only valid JSON with exactly these values and no additional keys: project is \"atlas\", priority is 3, ready is true, and owners are [\"Ada\", \"Lin\"].","validator":"json_exact","expected":{"project":"atlas","priority":3,"ready":true,"owners":["Ada","Lin"]}},
+    {"id":"tool_format","prompt":"Represent this tool call as JSON only: call weather for Tokyo using celsius. Use exactly {\"tool\":\"weather\",\"arguments\":{\"city\":\"Tokyo\",\"unit\":\"celsius\"}}.","validator":"json_exact","expected":{"tool":"weather","arguments":{"city":"Tokyo","unit":"celsius"}}},
+    {"id":"long_context","prompt_prefix":"Read the records below and identify the deployment authorization code in Record 073. End your response exactly with FINAL: <code>.\n\n","validator":"final","expected":"KITE-7391","generated_records":{"count":100,"template":"Record {index:03d}: value-{index:03d}","override_index":73,"override":"Record 073: deployment authorization code KITE-7391"}}
+  ]
+}

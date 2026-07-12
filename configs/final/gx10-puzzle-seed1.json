@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "name": "final-gx10-puzzle-seed1",
+  "model": "Qwen/Qwen3.6-35B-A3B",
+  "served_model": "qwen36-35b-a3b-nvfp4-mtp",
+  "model_revision": "995ad96eacd98c81ed38be0c5b274b04031597b0",
+  "platform_id": "asus-gx10",
+  "quantization": "NVIDIA ModelOpt NVFP4 checkpoint, Marlin weight-only runtime fallback",
+  "runtime": "vllm",
+  "runtime_revision": "vLLM main 1bd8f80a643efb5f977469692e458fd9a4fd3b4f + mapping patch 67d306c3eff39bffb654412b637b17e44f45db4a",
+  "mtp_enabled": true,
+  "context_tokens": 4096,
+  "full_launch_command": "docker run --gpus all --ipc=host -p 8000:8000 qwen36-vllm-patched:main nvidia/Qwen3.6-35B-A3B-NVFP4 --revision 491c2f1ea524c639598bf8fa787a93fed5a6fbce --served-model-name qwen36-35b-a3b-nvfp4-mtp --trust-remote-code --max-model-len 4096 --gpu-memory-utilization 0.85 --max-num-seqs 1 --enforce-eager --speculative-config '{\"method\":\"mtp\",\"num_speculative_tokens\":3,\"moe_backend\":\"triton\"}'",
+  "kv_cache_enabled": true,
+  "endpoint": {
+    "base_url": "http://gx10.tailnet.invalid:8000/v1",
+    "api_key_env": "OPENAI_API_KEY",
+    "timeout_seconds": 300
+  },
+  "generation": {
+    "max_tokens": 256,
+    "temperature": 1.0,
+    "top_p": 0.95,
+    "seed": 1,
+    "extra_body": {
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      }
+    }
+  },
+  "workload": {
+    "prompts": [
+      "What is the capital of France? End your response exactly with FINAL: Paris.",
+      "Write a Python function fibonacci(n) returning the first n Fibonacci numbers starting with 0. Return only executable Python code.",
+      "Three machines make three parts in three minutes at identical constant rates. How many minutes do 100 machines need to make 2,000 parts? End your response exactly with FINAL: 60.",
+      "Return only valid JSON with exactly these values and no additional keys: project is \"atlas\", priority is 3, ready is true, and owners are [\"Ada\", \"Lin\"].",
+      "Represent this tool call as JSON only: call weather for Tokyo using celsius. Use exactly {\"tool\":\"weather\",\"arguments\":{\"city\":\"Tokyo\",\"unit\":\"celsius\"}}.",
+      "Read the records below and identify the deployment authorization code in Record 073. End your response exactly with FINAL: <code>.\n\nRecord 000: value-000\nRecord 001: value-001\nRecord 002: value-002\nRecord 003: value-003\nRecord 004: value-004\nRecord 005: value-005\nRecord 006: value-006\nRecord 007: value-007\nRecord 008: value-008\nRecord 009: value-009\nRecord 010: value-010\nRecord 011: value-011\nRecord 012: value-012\nRecord 013: value-013\nRecord 014: value-014\nRecord 015: value-015\nRecord 016: value-016\nRecord 017: value-017\nRecord 018: value-018\nRecord 019: value-019\nRecord 020: value-020\nRecord 021: value-021\nRecord 022: value-022\nRecord 023: value-023\nRecord 024: value-024\nRecord 025: value-025\nRecord 026: value-026\nRecord 027: value-027\nRecord 028: value-028\nRecord 029: value-029\nRecord 030: value-030\nRecord 031: value-031\nRecord 032: value-032\nRecord 033: value-033\nRecord 034: value-034\nRecord 035: value-035\nRecord 036: value-036\nRecord 037: value-037\nRecord 038: value-038\nRecord 039: value-039\nRecord 040: value-040\nRecord 041: value-041\nRecord 042: value-042\nRecord 043: value-043\nRecord 044: value-044\nRecord 045: value-045\nRecord 046: value-046\nRecord 047: value-047\nRecord 048: value-048\nRecord 049: value-049\nRecord 050: value-050\nRecord 051: value-051\nRecord 052: value-052\nRecord 053: value-053\nRecord 054: value-054\nRecord 055: value-055\nRecord 056: value-056\nRecord 057: value-057\nRecord 058: value-058\nRecord 059: value-059\nRecord 060: value-060\nRecord 061: value-061\nRecord 062: value-062\nRecord 063: value-063\nRecord 064: value-064\nRecord 065: value-065\nRecord 066: value-066\nRecord 067: value-067\nRecord 068: value-068\nRecord 069: value-069\nRecord 070: value-070\nRecord 071: value-071\nRecord 072: value-072\nRecord 073: deployment authorization code KITE-7391\nRecord 074: value-074\nRecord 075: value-075\nRecord 076: value-076\nRecord 077: value-077\nRecord 078: value-078\nRecord 079: value-079\nRecord 080: value-080\nRecord 081: value-081\nRecord 082: value-082\nRecord 083: value-083\nRecord 084: value-084\nRecord 085: value-085\nRecord 086: value-086\nRecord 087: value-087\nRecord 088: value-088\nRecord 089: value-089\nRecord 090: value-090\nRecord 091: value-091\nRecord 092: value-092\nRecord 093: value-093\nRecord 094: value-094\nRecord 095: value-095\nRecord 096: value-096\nRecord 097: value-097\nRecord 098: value-098\nRecord 099: value-099"
+    ],
+    "concurrency": 1,
+    "repetitions": 1,
+    "warmup_repetitions": 0,
+    "cache_state": "cold_prompt"
+  },
+  "tags": {
+    "suite": "preserved-puzzle-quality-v1",
+    "device": "gx10",
+    "artifact_revision": "491c2f1ea524c639598bf8fa787a93fed5a6fbce",
+    "backend": "marlin-weight-only",
+    "mtp_method": "mtp",
+    "mtp_speculative_tokens": "3",
+    "stage": "final",
+    "seed": "1",
+    "context_label": "4k",
+    "quality_task": "puzzle-v1"
+  }
+}

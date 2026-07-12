@@ -47,7 +47,7 @@ Reproducible infrastructure and retained results for comparing **Qwen3.6-35B-A3B
 
 ```bash
 python3 -m venv .venv
-.venv/bin/pip install -e '.[test,parquet]'
+.venv/bin/pip install -e '.[test,parquet,figures]'
 .venv/bin/pytest
 ```
 
@@ -77,6 +77,20 @@ The authoritative contract is `schemas/result-v1.schema.json`, mirrored by `Resu
 5. Validate before generating reports. Never hand-edit result files or generated reports.
 6. Populate `reports/compatibility-matrix.md` only from reproduced runs.
 
-## Non-goals for Stage 1
+## Final artifacts
 
-No model downloads, remote execution, benchmark runs, publishing, scoring claims, or cross-machine result aggregation were performed while creating this scaffold.
+- `reports/final-technical-report.md`: findings, methodology, results, and limitations
+- `reports/mtp-correctness-final.md`: scoped MTP correctness evidence
+- `reports/upstream-issue-pr-drafts.md`: unpublished upstream-ready issue/PR drafts
+- `reports/puzzle-results.md`: preserved five-seed Puzzle outcomes
+- `reports/draft-x-thread.md`: unpublished evidence-linked X thread
+- `figures/`: regenerated SVG and PNG charts
+
+Regenerate processed results and every retained chart with:
+
+```bash
+python scripts/regenerate_report.py --root .
+python scripts/generate_final_figures.py
+```
+
+Power, energy, comparable peak-memory, and final concurrency charts are intentionally absent because the retained dataset does not contain defensible comparable measurements for those axes. Missing telemetry is not estimated.

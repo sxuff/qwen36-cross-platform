@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620">
+<rect width="100%" height="100%" fill="#0b1220"/>
+<text x="100" y="38" fill="white" font-size="26" font-family="sans-serif" font-weight="700">Decode throughput versus context</text>
+<line x1="100" y1="530.0" x2="950" y2="530.0" stroke="#334155"/>
+<text x="88" y="535.0" text-anchor="end" fill="#94a3b8" font-size="14" font-family="sans-serif">0</text>
+<line x1="100" y1="438.0" x2="950" y2="438.0" stroke="#334155"/>
+<text x="88" y="443.0" text-anchor="end" fill="#94a3b8" font-size="14" font-family="sans-serif">17</text>
+<line x1="100" y1="346.0" x2="950" y2="346.0" stroke="#334155"/>
+<text x="88" y="351.0" text-anchor="end" fill="#94a3b8" font-size="14" font-family="sans-serif">35</text>
+<line x1="100" y1="254.0" x2="950" y2="254.0" stroke="#334155"/>
+<text x="88" y="259.0" text-anchor="end" fill="#94a3b8" font-size="14" font-family="sans-serif">52</text>
+<line x1="100" y1="162.0" x2="950" y2="162.0" stroke="#334155"/>
+<text x="88" y="167.0" text-anchor="end" fill="#94a3b8" font-size="14" font-family="sans-serif">70</text>
+<line x1="100" y1="70.0" x2="950" y2="70.0" stroke="#334155"/>
+<text x="88" y="75.0" text-anchor="end" fill="#94a3b8" font-size="14" font-family="sans-serif">87</text>
+<text x="100.0" y="562" text-anchor="middle" fill="#cbd5e1" font-size="16" font-family="sans-serif">32K</text>
+<text x="464.3" y="562" text-anchor="middle" fill="#cbd5e1" font-size="16" font-family="sans-serif">128K</text>
+<text x="950.0" y="562" text-anchor="middle" fill="#cbd5e1" font-size="16" font-family="sans-serif">256K</text>
+<polyline points="100.0,119.3 464.3,315.4 950.0,394.4" fill="none" stroke="#22c55e" stroke-width="4"/>
+<circle cx="100.0" cy="119.3" r="7" fill="#22c55e"/>
+<text x="100.0" y="105.3" text-anchor="middle" fill="white" font-size="14" font-family="sans-serif">77.6</text>
+<circle cx="464.3" cy="315.4" r="7" fill="#22c55e"/>
+<text x="464.3" y="301.4" text-anchor="middle" fill="white" font-size="14" font-family="sans-serif">40.6</text>
+<circle cx="950.0" cy="394.4" r="7" fill="#22c55e"/>
+<text x="950.0" y="380.4" text-anchor="middle" fill="white" font-size="14" font-family="sans-serif">25.6</text>
+<polyline points="100.0,325.3 464.3,378.3 950.0,429.7" fill="none" stroke="#60a5fa" stroke-width="4"/>
+<circle cx="100.0" cy="325.3" r="7" fill="#60a5fa"/>
+<text x="100.0" y="311.3" text-anchor="middle" fill="white" font-size="14" font-family="sans-serif">38.7</text>
+<circle cx="464.3" cy="378.3" r="7" fill="#60a5fa"/>
+<text x="464.3" y="364.3" text-anchor="middle" fill="white" font-size="14" font-family="sans-serif">28.7</text>
+<circle cx="950.0" cy="429.7" r="7" fill="#60a5fa"/>
+<text x="950.0" y="415.7" text-anchor="middle" fill="white" font-size="14" font-family="sans-serif">18.9</text>
+<rect x="100" y="586" width="18" height="18" fill="#22c55e"/>
+<text x="126" y="601" fill="#e2e8f0" font-size="15" font-family="sans-serif">GX10 NVFP4 + MTP</text>
+<rect x="360" y="586" width="18" height="18" fill="#60a5fa"/>
+<text x="386" y="601" fill="#e2e8f0" font-size="15" font-family="sans-serif">M2 Max MLX 4-bit</text>
+<text transform="translate(24 310.0) rotate(-90)" text-anchor="middle" fill="#cbd5e1" font-size="16" font-family="sans-serif">Median decode, tokens/s</text>
+</svg>

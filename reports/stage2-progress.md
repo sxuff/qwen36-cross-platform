@@ -159,7 +159,7 @@ The Mac was rebooted, allowed to settle, and then rerun with MLX 4-bit, `--promp
 - Median decode: 28.66 tok/s (24.39-29.53 tok/s).
 - Median E2E: 553.76 s (499.49-601.56 s).
 
-This replaces the earlier environment blocker with a controlled post-reboot result. The Mac 256K matrix was prepared but did not run overnight; no 256K Mac success, OOM, or unsupported classification is claimed.
+This replaces the earlier environment blocker with a controlled post-reboot result. The subsequent 256K screen is reported below.
 
 ## 256K GX10 retrieval screen
 
