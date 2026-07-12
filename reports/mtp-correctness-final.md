@@ -31,7 +31,7 @@ GX10 binary SHA-256: 960d4a056836f9c735685225ea0e9b7dba5314b8597513b4f767adc3af2
 M2 Max binary SHA-256: 53373482c3113bd7c2ead74a5a34df5aa6eb4ab34225aef659c04831a0e55198
 ```
 
-Sources: `reports/stage1-checkpoint.md` and `reports/compatibility-matrix.md`.
+Sources: `reports/devlog/stage1-checkpoint.md` and `reports/compatibility-matrix.md`.
 
 ## 1. Patched vLLM on GX10
 
@@ -76,7 +76,7 @@ All ten reconstructed outputs had SHA-256:
 
 This is 900 accepted draft tokens out of 930 proposed (96.77%). The retained SSE and JSON responses showed no malformed SSE, duplicated, skipped, reordered, or corrupted text.
 
-Sources: `mtp-parity/test_streaming_parity.py`, `mtp-parity/streaming-parity-summary.json`, and `reports/stage1-checkpoint.md`.
+Sources: `mtp-parity/test_streaming_parity.py`, `mtp-parity/streaming-parity-summary.json`, and `reports/devlog/stage1-checkpoint.md`.
 
 ### Prefix-cache stability
 
@@ -125,7 +125,7 @@ Observed Stage 2/3 results for the same official NVFP4 checkpoint through patche
 
 These results demonstrate executable and retrieval correctness in the tested tasks. They do not justify claiming that MTP never changes serialized output structure.
 
-Source: `reports/stage2-progress.md`.
+Source: `reports/devlog/stage2-progress.md`.
 
 ### Direct MTP-on/off parity limitation
 
@@ -173,7 +173,7 @@ MTP-on/off output SHA-256: b54d75e36e69c4c7a4619440d53db15f801ae40240abd155bb25d
 
 The MTP-on and MTP-off outputs were byte-identical on both platforms. This is the repository's strongest direct MTP parity result.
 
-Source: `reports/stage1-checkpoint.md`.
+Source: `reports/devlog/stage1-checkpoint.md`.
 
 ### Broader task checks
 
@@ -184,7 +184,7 @@ Stage 2 shows that exact byte identity is not universal across longer generation
 
 The observed performance effect was backend-dependent: MTP improved the GX10 CUDA coding run and regressed the M2 Max Metal coding run. This is a performance observation, not a correctness failure.
 
-Source: `reports/stage2-progress.md`.
+Source: `reports/devlog/stage2-progress.md`.
 
 ### Required b9222 workaround
 
@@ -212,7 +212,7 @@ Stable commands add:
 
 This restriction prevents valid concurrency 2/4 testing under revision `9a532ae4bab1b164052ce60a738f78538b421c66`. MTP correctness is therefore verified only under the single-slot, cache-disabled workaround.
 
-Sources: `reports/stage1-checkpoint.md`, `raw-results/run-4f340a86b21408b3ed5e/`, and `raw-results/run-3253646a9c2f9fa59109/`.
+Sources: `reports/devlog/stage1-checkpoint.md` and the complete `raw-results/` tree in the [Hugging Face dataset](https://huggingface.co/datasets/tekosML/qwen36-cross-platform-benchmark/tree/main/raw-results).
 
 ## Final claim language
 

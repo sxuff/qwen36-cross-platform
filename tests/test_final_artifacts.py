@@ -27,10 +27,12 @@ def test_preserved_puzzle_contract_and_validators():
     assert long_prompt.count("Record ") == 101
 
 
-def test_final_figure_aggregation_uses_retained_long_context_rows():
-    figures = load_script("generate_final_figures")
-    data = figures.aggregate()
-    assert data[("GX10 NVFP4 + MTP", 256)]["completed"] == 12
-    assert data[("GX10 NVFP4 + MTP", 256)]["expected"] == 12
-    assert data[("M2 Max MLX 4-bit", 256)]["completed"] == 9
-    assert data[("M2 Max MLX 4-bit", 256)]["expected"] == 12
+def test_final_reports_embed_checked_in_figures():
+    report = (ROOT / "reports/final-technical-report.md").read_text()
+    for name in (
+        "ttft-vs-context.png",
+        "decode-vs-context.png",
+        "request-completion-vs-context.png",
+    ):
+        assert (ROOT / "figures" / name).is_file()
+        assert f"../figures/{name}" in report

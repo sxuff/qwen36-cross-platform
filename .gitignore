@@ -4,4 +4,7 @@ __pycache__/
 .pytest_cache/
 *.egg-info/
 reproductions/gx10-vllm-nvfp4-scale-mapping/vllm-source/
+raw-results/
+processed-results/
+data/
 .env

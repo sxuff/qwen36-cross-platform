@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this benchmark or dataset, please cite this repository and the associated Hugging Face dataset."
+title: "Qwen3.6-35B-A3B Cross-Platform Benchmark: GX10 vs M2 Max"
+type: dataset
+authors:
+  - family-names: "sxuff"
+repository-code: "https://github.com/sxuff/qwen36-cross-platform"
+url: "https://huggingface.co/datasets/tekosML/qwen36-cross-platform-benchmark"
+license: Apache-2.0
+version: 1.0.0
+date-released: 2026-07-12
+keywords:
+  - Qwen
+  - local LLM
+  - MLX
+  - vLLM
+  - NVIDIA GB10
+  - Apple Silicon

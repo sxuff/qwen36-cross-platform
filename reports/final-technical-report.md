@@ -16,6 +16,22 @@ Evidence label: **tested**. All numbers below come from retained append-only JSO
 5. **Native Qwen MTP was backend-dependent.** Q4_K_M atomic coding improved 26.87% in median decode on GX10 CUDA and regressed 19.35% on M2 Max Metal. The official NVFP4 vLLM path showed a much larger coding speed increase while retaining executable coding and retrieval correctness, but tool-envelope validity worsened.
 6. **The requested “NVFP4 on GB10” label needs a qualification.** The official NVIDIA checkpoint loaded only after a runtime mapping patch, and vLLM reported a Marlin weight-only fallback. These results do not prove native GB10 FP4 arithmetic.
 
+## Figures
+
+### Time to first token versus context
+
+![Median TTFT versus context](../figures/ttft-vs-context.png)
+
+### Decode throughput versus context
+
+![Median decode throughput versus context](../figures/decode-vs-context.png)
+
+### Request completion versus context
+
+![Request completion versus context](../figures/request-completion-vs-context.png)
+
+After fetching the sanitized dataset into `data/`, all figures regenerate with `python scripts/generate_final_figures.py --data-root data --output figures`.
+
 ## Systems and immutable lineage
 
 ### Canonical model

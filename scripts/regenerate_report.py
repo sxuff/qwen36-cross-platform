@@ -21,7 +21,7 @@ def main():
     def med(field):
         vals=[r[field] for r in complete if r.get(field) is not None]
         return f"{statistics.median(vals):.3f}" if vals else "n/a"
-    report=root/"reports"/"summary.md"; report.parent.mkdir(parents=True,exist_ok=True)
+    report=root/"reports"/"devlog"/"generated-summary.md"; report.parent.mkdir(parents=True,exist_ok=True)
     report.write_text(f"# Generated benchmark summary\n\nDo not edit; regenerate with `scripts/regenerate_report.py`.\n\n- Rows: {len(rows)}\n- Complete: {len(complete)}\n- Errors: {len(rows)-len(complete)}\n- Median TTFT (seconds): {med('ttft_seconds')}\n- Median per-request decode (tokens/second): {med('per_request_decode_tokens_per_second')}\n- Median per-request end-to-end (seconds): {med('per_request_end_to_end_seconds')}\n- Median aggregate throughput (tokens/second): {med('aggregate_tokens_per_second')}\n- Parquet: {parquet}\n")
     print(json.dumps({"rows":len(rows),"report":str(report),"parquet":parquet}))
 if __name__=="__main__": main()
